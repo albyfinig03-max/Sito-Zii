@@ -103,31 +103,67 @@ p { margin: 0 0 1em; }
 .sopratitolo { font-size: .8rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--olive); margin-bottom: 1.4rem; }
 .lead { font-size: 1.2rem; max-width: 34em; }
 .hero-actions { display: flex; gap: .9rem; flex-wrap: wrap; margin-top: 2rem; }
-.hero-photo { margin: 0; position: relative; }
-.hero-photo img { width: 100%; height: 100%; min-height: 600px; object-fit: cover; }
+.hero-photo { margin: 0; position: relative; overflow: hidden; }
+.hero-photo img { width: 100%; height: 100%; min-height: 600px; object-fit: cover; animation: avvicina 2.8s cubic-bezier(.2,.6,.2,1) both; }
+@keyframes avvicina { from { transform: scale(1.07); opacity: .4; } to { transform: none; opacity: 1; } }
 .hero-photo figcaption {
   position: absolute; left: 0; bottom: 0; background: var(--paper); padding: .6rem 1.1rem;
   font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--bordeaux);
 }
 
 /* ---------- La nostra storia: articolo di rivista ---------- */
-.storia-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(2.5rem, 6vw, 5.5rem); align-items: start; }
-.storia-foto { margin: 0; position: sticky; top: 110px; }
+.storia-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(2.5rem, 6vw, 5.5rem); align-items: center; }
+.storia-foto { margin: 0; }
 .storia-foto img { border: 1px solid var(--line); padding: .55rem; background: var(--paper); box-shadow: var(--shadow); }
 .storia-foto figcaption, .ritaglio figcaption, .mappa-colline figcaption {
   font-family: var(--serif); font-style: italic; font-size: .95rem; color: var(--brown-soft); margin-top: .8rem;
 }
 .standfirst { font-family: var(--serif); font-style: italic; font-size: clamp(1.25rem, 2.2vw, 1.55rem); line-height: 1.4; color: var(--brown-900); margin-bottom: 1.4rem; }
-.dateline { font-size: .78rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--olive); padding-bottom: 1.4rem; margin-bottom: 1.8rem; border-bottom: 1px solid var(--line); }
-.storia-corpo { column-count: 2; column-gap: 2.6rem; column-rule: 1px solid var(--line); }
+.dateline { font-size: .78rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--olive); margin-bottom: 1.2rem; }
+.storia-testo .standfirst { padding-bottom: 1.6rem; border-bottom: 1px solid var(--line); }
+.storia-corpo { max-width: 36em; }
 .storia-corpo p { break-inside: avoid; }
 .storia-corpo > p:first-child::first-letter {
   float: left; font-family: var(--serif); font-size: 4.4em; line-height: .8; color: var(--bordeaux);
   padding: .06em .1em 0 0;
 }
-.pullquote { column-span: all; margin: 1.2rem 0 2rem; padding: 1.2rem 0; border-block: 1px solid var(--bordeaux); text-align: center; }
+.pullquote { margin: 1.6rem 0 1.8rem; padding: 1.2rem 0; border-block: 1px solid var(--bordeaux); text-align: center; }
 .pullquote p { margin: 0; font-family: var(--serif); font-style: italic; font-size: clamp(1.6rem, 3vw, 2.2rem); color: var(--bordeaux); }
 .firma { font-family: var(--script); font-size: 2.4rem; color: var(--bordeaux); margin: .8rem 0 0; text-align: right; }
+
+/* ---------- La nostra filosofia ---------- */
+.filosofia { padding: clamp(3.5rem, 8vw, 6rem) 0; border-block: 1px solid var(--line); background: var(--grain), var(--cream); }
+.filosofia-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+.filosofia h2 { font-size: clamp(2rem, 4.2vw, 3.2rem); margin: 0; }
+.filosofia h2 em { display: block; font-style: normal; color: var(--bordeaux); }
+.filosofia p:last-child { margin-bottom: 0; }
+
+/* ---------- Racconti della cucina ---------- */
+.cat-tema { display: block; font-family: var(--sans); font-style: normal; font-size: .76rem; line-height: 1.4; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--olive); margin-bottom: .7rem; }
+.cat-testo h3 + p { margin-bottom: .9rem; }
+.decorativa { font-family: var(--script); font-size: 1.9rem; line-height: 1.2; color: var(--bordeaux); margin-top: 1.2rem !important; }
+.croissant { display: grid; grid-template-columns: .9fr 1.1fr; gap: 1.4rem; align-items: start; }
+.croissant-foto { margin: 0; background: var(--paper); border: 1px solid var(--line); padding: .5rem .5rem 0; }
+.croissant-foto figcaption { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; text-align: center; color: var(--bordeaux); padding: .7rem 0 .65rem; }
+.fisica { background: var(--paper); border: 3px double var(--olive); padding: 1.6rem 1.7rem; font-size: 1rem; }
+.fisica-tema { display: block; font-family: var(--sans); font-style: normal; font-size: .74rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--olive); margin-top: .5rem; }
+.fisica h4 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.6rem; color: var(--brown-900); margin: 0 0 .8rem; }
+.fisica p:last-child { margin-bottom: 0; }
+.croissant .placeholder { grid-column: 1 / -1; margin: 0; }
+
+/* ---------- Le cose buone si incontrano ---------- */
+.abbinamenti-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(1.5rem, 4vw, 2.6rem); align-items: stretch; }
+.abbinamento-foto { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(1.4rem, 3vw, 2.2rem); align-items: center; }
+.abbinamento-foto figure { margin: 0; background: var(--paper); border: 1px solid var(--line); padding: .5rem .5rem 0; }
+.abbinamento-foto figcaption { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; text-align: center; color: var(--bordeaux); padding: .7rem 0 .65rem; }
+.abbinamento h3 { font-style: italic; font-size: clamp(1.5rem, 2.4vw, 1.85rem); }
+.abbinamento-burri { background: var(--paper); border: 3px double var(--bordeaux); padding: 2rem 1.9rem; }
+.abbinamento-burri .ramo { width: 96px; height: 38px; color: var(--sage); display: block; margin-bottom: .8rem; }
+.degustazione { margin: 1.4rem 0; padding: 0; }
+.degustazione div { padding: .8rem 0; border-top: 1px solid var(--line); }
+.degustazione dt { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--bordeaux); }
+.degustazione dd { margin: .15rem 0 0; color: var(--brown-soft); font-size: 1rem; }
+.nota-selezione { font-size: .92rem; color: var(--brown-soft); margin: 0; }
 
 /* ---------- La frase sulla parete ---------- */
 .frase { background: var(--grain), var(--kraft); padding: clamp(4rem, 9vw, 6.5rem) 0; text-align: center; border-block: 1px solid var(--line); }
@@ -137,11 +173,11 @@ p { margin: 0 0 1em; }
 .frase footer { font-size: .78rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--olive); }
 
 /* ---------- Specialità: ogni categoria come un articolo ---------- */
-.cat { display: grid; grid-template-columns: 270px 1fr; gap: 2.4rem; padding: 2.6rem 0; border-top: 1px solid var(--line); align-items: start; }
+.cat { display: grid; grid-template-columns: 330px 1fr; gap: clamp(2rem, 4vw, 3.4rem); padding: 2.6rem 0; border-top: 1px solid var(--line); align-items: start; }
 .cat-testo { position: sticky; top: 110px; }
 .cat-testo h3 { font-style: italic; font-size: 1.85rem; color: var(--brown-900); margin-bottom: .6rem; }
 .cat-testo p { color: var(--brown-soft); margin: 0; }
-.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 1rem; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 1rem; }
 .gallery .g-wide { grid-column: span 2; }
 .gallery figure { margin: 0; background: var(--paper); border: 1px solid var(--line); padding: .5rem .5rem 0; transition: border-color .2s; }
 .gallery figure:hover { border-color: var(--bordeaux); }
@@ -200,7 +236,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Dal nostro bancone ---------- */
 .novita { background: var(--grain), var(--cream); }
-.posts { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); }
+.posts { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); }
 .post .g-btn { border: 1px solid var(--line); padding: .5rem; background: var(--paper); margin-bottom: 1.1rem; }
 .post .g-btn img { aspect-ratio: 4 / 5; }
 .post h3 { font-size: 1.35rem; margin-bottom: .4rem; }
@@ -208,6 +244,13 @@ p { margin: 0 0 1em; }
 .social { display: flex; align-items: center; justify-content: center; gap: 1rem 1.5rem; flex-wrap: wrap; margin: 2.8rem 0 0; padding-top: 2.2rem; border-top: 1px solid var(--line); font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--brown-900); }
 
 /* ---------- Contatti e orari ---------- */
+.contatti-lead { font-size: 1.15rem; color: var(--brown-soft); max-width: 32em; }
+.firma-sinistra { text-align: left; font-size: 2rem; margin: 0 0 1.8rem; }
+.contatti-media { display: grid; grid-template-columns: .55fr 1fr; gap: 1rem; align-items: start; }
+.contatti-foto { margin: 0; background: var(--paper); border: 1px solid var(--line); padding: .5rem .5rem 0; }
+.contatti-foto .g-btn img { aspect-ratio: 9 / 19; }
+.contatti-foto figcaption { font-size: .72rem; letter-spacing: .12em; text-transform: uppercase; text-align: center; color: var(--bordeaux); padding: .65rem 0 .6rem; }
+.sottotitolo-sezione { font-family: var(--serif); font-style: italic; font-size: 1.3rem; color: var(--bordeaux); margin-top: -.3rem; }
 .contatti-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2.5rem, 6vw, 5rem); align-items: start; }
 .contact-list { list-style: none; padding: 0; margin: 0 0 2rem; }
 .contact-list li { display: grid; grid-template-columns: 110px 1fr; gap: .8rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
@@ -248,6 +291,14 @@ p { margin: 0 0 1em; }
   border: 0; background: var(--ivory); color: var(--bordeaux); font-size: 1.6rem; line-height: 1; cursor: pointer;
 }
 
+/* ---------- Piccole animazioni ---------- */
+.js .reveal { opacity: 0; transform: translateY(22px); transition: opacity 1s ease, transform 1s cubic-bezier(.2,.6,.2,1); }
+.js .reveal.visto { opacity: 1; transform: none; }
+.g-btn { overflow: hidden; }
+.g-btn img { transition: transform 1.2s cubic-bezier(.2,.6,.2,1); }
+.g-btn:hover img { transform: scale(1.035); }
+.ritaglio .g-btn:hover img { transform: none; }
+
 /* ---------- Schermi piccoli ---------- */
 @media (max-width: 960px) {
   .hero-inner, .storia-grid, .territorio-grid, .occasioni-grid, .stampa-grid, .contatti-grid { grid-template-columns: 1fr; }
@@ -257,6 +308,7 @@ p { margin: 0 0 1em; }
   .cat { grid-template-columns: 1fr; gap: 1.2rem; }
   .cat-testo { position: static; }
   .posts { grid-template-columns: 1fr 1fr; }
+  .croissant, .abbinamenti-grid, .abbinamento-foto, .filosofia-grid, .contatti-media { grid-template-columns: 1fr; }
   .mappa-colline svg { max-width: 360px; }
 }
 @media (max-width: 640px) {
@@ -274,5 +326,9 @@ p { margin: 0 0 1em; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+  .hero-photo img { animation: none; }
+  .g-btn img { transition: none; }
+  .g-btn:hover img { transform: none; }
   .btn, .gallery figure, .nav a, .ritaglio .g-btn { transition: none; }
 }

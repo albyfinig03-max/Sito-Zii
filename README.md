@@ -7,7 +7,8 @@ Pubblicato gratis con GitHub Pages dal branch `main`.
 
 - `index.html`: tutte le sezioni (home, chi siamo, specialità, orari, contatti)
 - `style.css`: stile
-- `assets/`: favicon e, in futuro, le foto
+- `assets/`: favicon
+- `assets/foto/`: le foto del negozio (JPG ridimensionati a 1400px)
 
 ## Segnaposto
 

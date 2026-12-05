@@ -3,25 +3,45 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gastronomia di Alice · Antignano (AT)</title>
-  <meta name="description" content="Gastronomia ad Antignano (AT): piatti pronti fatti in casa, specialità piemontesi e cucina di stagione preparata ogni giorno da Alice.">
+  <title>La Cousinera · Dispensario gastronomico · Antignano (AT)</title>
+  <meta name="description" content="La Cousinera, dispensario gastronomico e cucina del territorio ad Antignano (AT): un laboratorio di delizie per il palato. Piatti pronti fatti in casa, formaggi, pane, dolci e specialità piemontesi.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Great+Vibes&family=Caveat:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+  <!-- Fregio tipografico classico: filetto, losanga centrale e volute simmetriche -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="fregio" viewBox="0 0 200 32">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M10 16 H70"/><path d="M130 16 H190"/>
+        <path d="M93 16 C88 15 85 9 80 9 C76 9 75 13 78 14 C80 15 81 13 80 12"/>
+        <path d="M93 16 C88 17 85 23 80 23 C76 23 75 19 78 18 C80 17 81 19 80 20"/>
+        <path d="M107 16 C112 15 115 9 120 9 C124 9 125 13 122 14 C120 15 119 13 120 12"/>
+        <path d="M107 16 C112 17 115 23 120 23 C124 23 125 19 122 18 C120 17 119 19 120 20"/>
+      </g>
+      <g fill="currentColor">
+        <path d="M100 9 L105.5 16 L100 23 L94.5 16Z"/>
+        <circle cx="5" cy="16" r="1.7"/><circle cx="195" cy="16" r="1.7"/>
+        <circle cx="73.5" cy="16" r="1.2"/><circle cx="126.5" cy="16" r="1.2"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <div class="tenda" aria-hidden="true"></div>
+
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="logo" href="#top">
-        <!-- DA COMPLETARE: nome ufficiale della gastronomia -->
-        <span class="logo-mark" aria-hidden="true">A</span>
-        <span class="logo-text">Gastronomia di Alice</span>
+      <a class="logo" href="#top" aria-label="La Cousinera, torna all'inizio">
+        <span class="logo-script">La Cousinera</span>
+        <span class="logo-sub">Dispensario gastronomico</span>
       </a>
       <nav class="nav" aria-label="Menu principale">
-        <a href="#chi-siamo">Chi siamo</a>
+        <a href="#laboratorio">Il laboratorio</a>
+        <a href="#galleria">Al banco</a>
         <a href="#specialita">Specialità</a>
         <a href="#orari">Orari</a>
         <a href="#contatti">Contatti</a>
@@ -34,37 +54,94 @@
     <!-- HOME -->
     <section class="hero">
       <div class="wrap hero-inner">
-        <p class="eyebrow">Gastronomia · Antignano (AT)</p>
-        <h1>Cucina di casa,<br>pronta da portare in tavola.</h1>
-        <p class="lead">Piatti preparati ogni mattina con ingredienti del territorio: antipasti piemontesi, primi fatti a mano, secondi e contorni di stagione. Passa a trovarci o prenota il tuo pranzo.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contatti">Prenota o chiama</a>
-          <a class="btn btn-ghost" href="#specialita">Scopri le specialità</a>
+        <div class="hero-text">
+          <p class="eyebrow">Dispensario gastronomico · Cucina del territorio</p>
+          <h1>Un laboratorio di <em>delizie</em> per il palato.</h1>
+          <svg class="fregio fregio-hero" aria-hidden="true"><use href="#fregio"/></svg>
+          <p class="lead">Ad Antignano, nel cuore dell'Astigiano, ogni mattina il banco si riempie di piatti fatti in casa, formaggi d'alpeggio, pane fragrante, crostate e dolci delle feste. Passa a trovarci, assaggia e porta a casa un po' di Piemonte.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contatti">Prenota o chiama</a>
+            <a class="btn btn-ghost" href="#galleria">Guarda cosa c'è al banco</a>
+          </div>
         </div>
-      </div>
-    </section>
-
-    <!-- CHI SIAMO -->
-    <section id="chi-siamo" class="section">
-      <div class="wrap two-col">
-        <div>
-          <p class="eyebrow">Chi siamo</p>
-          <h2>Una cuoca, una cucina, un paese.</h2>
-          <p>Alice cucina da sempre per chi ama mangiare bene. Con questa gastronomia porta ad Antignano i sapori di casa: ricette della tradizione piemontese, cotture lente e materie prime scelte da produttori della zona.</p>
-          <p class="placeholder">[DA COMPLETARE: due o tre righe sulla storia di Alice, da dove viene la passione, esperienze precedenti, data di apertura.]</p>
-        </div>
-        <figure class="photo-placeholder" aria-label="Spazio per una foto">
-          <span>Foto di Alice o del negozio<br><small>[DA COMPLETARE]</small></span>
+        <figure class="hero-photo polaroid tilt-r">
+          <img src="assets/foto/vetrina-chiesa.jpg" alt="La vetrina della Cousinera con la scritta in corsivo, ghirlanda di fiori e zucche, e la chiesa riflessa nel vetro" width="1069" height="1400" fetchpriority="high">
+          <figcaption>La nostra vetrina, davanti alla chiesa</figcaption>
         </figure>
       </div>
     </section>
 
-    <!-- SPECIALITÀ -->
-    <section id="specialita" class="section section-alt">
+    <!-- IL LABORATORIO / CHI SIAMO -->
+    <section id="laboratorio" class="section">
+      <div class="wrap two-col">
+        <div>
+          <p class="eyebrow">Il laboratorio</p>
+          <h2>Una cucina, un banco, un paese.</h2>
+          <p>La Cousinera è il dispensario gastronomico di Alice: una bottega dove si cucina davvero, ogni giorno, con ricette della tradizione piemontese, cotture lente e materie prime scelte da produttori della zona.</p>
+          <p>Al banco trovi i piatti pronti del giorno, salumi e formaggi tagliati al momento, pane e grissini, le uova fresche dell'Azienda Agricola Tavernola e una dispensa di conserve, vini e golosità da regalare.</p>
+          <p class="placeholder">[DA COMPLETARE: due o tre righe sulla storia di Alice, da dove viene la passione, esperienze precedenti, data di apertura.]</p>
+          <p class="handnote">«Ti amo e ti adoro come la salsa al pomodoro.» <span>scritto sulla parete del negozio</span></p>
+        </div>
+        <div class="collage">
+          <figure class="polaroid tilt-l">
+            <img src="assets/foto/bancone.jpg" alt="Il bancone della Cousinera con formaggi, salumi, grissini e piatti pronti sotto le lampade" width="1400" height="1050" loading="lazy">
+          </figure>
+          <figure class="polaroid tilt-r collage-small">
+            <img src="assets/foto/vetrina-verticale.jpg" alt="La scritta La Cousinera sulla vetrina, con zucche e piantine di rosmarino" width="645" height="1400" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERIA -->
+    <section id="galleria" class="section section-kraft">
       <div class="wrap">
-        <p class="eyebrow">Specialità</p>
-        <h2>Cosa trovi al banco</h2>
-        <p class="section-lead">Il menu cambia con le stagioni e con il mercato. Qui sotto un esempio di quello che prepariamo.</p>
+        <div class="section-head">
+          <p class="eyebrow">Al banco</p>
+          <h2>Fatto qui, ogni giorno</h2>
+          <svg class="fregio" aria-hidden="true"><use href="#fregio"/></svg>
+          <p class="section-lead">Un giro tra le vetrine e gli scaffali della Cousinera. Tocca una foto per vederla più grande.</p>
+        </div>
+
+        <h3 class="gallery-title"><span>Piatti pronti</span></h3>
+        <div class="gallery">
+          <figure class="g-wide"><button type="button" class="g-btn"><img src="assets/foto/piatti-dallalto.jpg" alt="Teglie di piatti pronti viste dall'alto: insalata di mare, insalata russa, peperonata, sformati, cavolfiore, budini" width="1400" height="908" loading="lazy"></button><figcaption>Il banco dei piatti del giorno</figcaption></figure>
+          <figure><button type="button" class="g-btn"><img src="assets/foto/vetrina-piatti.jpg" alt="Vetrina refrigerata con lasagne, legumi, salumi, tomini e croissant appena sfornati" width="1060" height="1400" loading="lazy"></button><figcaption>Lasagne, tomini e croissant</figcaption></figure>
+        </div>
+
+        <h3 class="gallery-title"><span>Formaggi e salumi</span></h3>
+        <div class="gallery">
+          <figure><button type="button" class="g-btn"><img src="assets/foto/formaggi-montagnard.jpg" alt="Forme di formaggio d'alpeggio sul bancone, con affettatrice e cassette di pane sullo sfondo" width="1104" height="1400" loading="lazy"></button><figcaption>Forme d'alpeggio</figcaption></figure>
+          <figure><button type="button" class="g-btn"><img src="assets/foto/fontina.jpg" alt="Una forma di Fontina DOP con uno spicchio tagliato, uva, noci e rosmarino" width="1072" height="1400" loading="lazy"></button><figcaption>Fontina Valle d'Aosta DOP</figcaption></figure>
+          <figure><button type="button" class="g-btn"><img src="assets/foto/formaggi-fiori.jpg" alt="Formaggi stagionati e una forma ricoperta di petali di fiori secchi" width="1077" height="1400" loading="lazy"></button><figcaption>La forma ai fiori</figcaption></figure>
+        </div>
+
+        <h3 class="gallery-title"><span>Forno e pasticceria</span></h3>
+        <div class="gallery">
+          <figure><button type="button" class="g-btn"><img src="assets/foto/pane-grissini.jpg" alt="Cassette di legno con baguette, grissini stirati a mano e panini" width="1061" height="1400" loading="lazy"></button><figcaption>Pane e grissini</figcaption></figure>
+          <figure><button type="button" class="g-btn"><img src="assets/foto/crostate.jpg" alt="Crostate alla confettura con la grata e un piccolo omino di pasta frolla" width="1071" height="1400" loading="lazy"></button><figcaption>Crostate appena sfornate</figcaption></figure>
+          <figure><button type="button" class="g-btn"><img src="assets/foto/torta-auguri.jpg" alt="Torta a forma di numero con panna, rose, fragole, lamponi e macarons, su un vassoio con la scritta Tanti Auguri" width="1067" height="1400" loading="lazy"></button><figcaption>Torte su ordinazione</figcaption></figure>
+          <figure><button type="button" class="g-btn"><img src="assets/foto/panettoni.jpg" alt="Panettoni artigianali incartati, con granella di zucchero e di nocciole" width="1047" height="1400" loading="lazy"></button><figcaption>Panettoni artigianali</figcaption></figure>
+        </div>
+
+        <h3 class="gallery-title"><span>La bottega e i regali</span></h3>
+        <div class="gallery">
+          <figure><button type="button" class="g-btn"><img src="assets/foto/banco-uova.jpg" alt="Il banco con grissini, cestini di biscotti e il cartello delle uova fresche di galline felici" width="1057" height="1400" loading="lazy"></button><figcaption>Uova di galline felici</figcaption></figure>
+          <figure><button type="button" class="g-btn"><img src="assets/foto/zaba-torta.jpg" alt="Una torta incartata con il fiocco rosso e l'etichetta La Cousinera, accanto alle scatole di zabaione" width="1242" height="1400" loading="lazy"></button><figcaption>Torta di nocciole e zabaione</figcaption></figure>
+          <figure><button type="button" class="g-btn"><img src="assets/foto/scaffale-natale.jpg" alt="Scaffale con confezioni natalizie, scatole di zabaione e vasi di frutta sciroppata" width="1120" height="1400" loading="lazy"></button><figcaption>Idee regalo per le feste</figcaption></figure>
+          <figure><button type="button" class="g-btn"><img src="assets/foto/interno-renna.jpg" alt="Angolo del negozio con carta da parati a foglie, una renna decorativa e la credenza con conserve, oli e farine" width="1061" height="1400" loading="lazy"></button><figcaption>La credenza della dispensa</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIALITÀ -->
+    <section id="specialita" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="eyebrow">Specialità</p>
+          <h2>Cosa trovi al banco</h2>
+          <p class="section-lead">Il menu cambia con le stagioni e con il mercato. Qui sotto un esempio di quello che prepariamo.</p>
+        </div>
         <p class="placeholder">[DA COMPLETARE: confermare o sostituire i piatti con quelli veri di Alice, ed eventuali prezzi.]</p>
 
         <div class="cards">
@@ -109,29 +186,33 @@
     </section>
 
     <!-- ORARI -->
-    <section id="orari" class="section">
+    <section id="orari" class="section section-kraft">
       <div class="wrap two-col">
         <div>
           <p class="eyebrow">Orari</p>
           <h2>Quando trovarci</h2>
+          <p>Il banco dei piatti pronti è al massimo a metà mattina: per pranzi e ordini grandi meglio chiamare il giorno prima.</p>
           <p class="placeholder">[DA COMPLETARE: orari reali di apertura.]</p>
         </div>
-        <table class="hours">
-          <tbody>
-            <tr><th scope="row">Lunedì</th><td>[orario]</td></tr>
-            <tr><th scope="row">Martedì</th><td>[orario]</td></tr>
-            <tr><th scope="row">Mercoledì</th><td>[orario]</td></tr>
-            <tr><th scope="row">Giovedì</th><td>[orario]</td></tr>
-            <tr><th scope="row">Venerdì</th><td>[orario]</td></tr>
-            <tr><th scope="row">Sabato</th><td>[orario]</td></tr>
-            <tr><th scope="row">Domenica</th><td>[orario]</td></tr>
-          </tbody>
-        </table>
+        <div class="lavagna">
+          <p class="lavagna-title">Orari</p>
+          <table class="hours">
+            <tbody>
+              <tr><th scope="row">Lunedì</th><td>[orario]</td></tr>
+              <tr><th scope="row">Martedì</th><td>[orario]</td></tr>
+              <tr><th scope="row">Mercoledì</th><td>[orario]</td></tr>
+              <tr><th scope="row">Giovedì</th><td>[orario]</td></tr>
+              <tr><th scope="row">Venerdì</th><td>[orario]</td></tr>
+              <tr><th scope="row">Sabato</th><td>[orario]</td></tr>
+              <tr><th scope="row">Domenica</th><td>[orario]</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <!-- CONTATTI -->
-    <section id="contatti" class="section section-alt">
+    <section id="contatti" class="section">
       <div class="wrap two-col">
         <div>
           <p class="eyebrow">Contatti</p>
@@ -143,7 +224,7 @@
             <li><strong>Email</strong><span>[DA COMPLETARE, se presente]</span></li>
             <li><strong>Social</strong><span>[DA COMPLETARE: Instagram / Facebook, se presenti]</span></li>
           </ul>
-          <p>Accettiamo prenotazioni per pranzi, cene e piccoli eventi. Chiamaci per ordinare in anticipo.</p>
+          <p>Accettiamo prenotazioni per pranzi, cene, torte su ordinazione e piccoli eventi. Chiamaci per ordinare in anticipo.</p>
         </div>
         <div class="map">
           <iframe
@@ -159,11 +240,40 @@
 
   <footer class="site-footer">
     <div class="wrap footer-inner">
-      <p>© <span id="year">2026</span> Gastronomia di Alice · Antignano (AT)</p>
-      <p class="placeholder-small">[DA COMPLETARE: ragione sociale e P. IVA]</p>
+      <div>
+        <p class="footer-logo">La Cousinera</p>
+        <p>Dispensario gastronomico · Cucina del territorio · Antignano (AT)</p>
+      </div>
+      <div>
+        <p>© <span id="year">2026</span> La Cousinera</p>
+        <p class="placeholder-small">[DA COMPLETARE: ragione sociale e P. IVA]</p>
+      </div>
     </div>
   </footer>
 
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <!-- Foto ingrandita -->
+  <dialog class="lightbox" aria-label="Foto ingrandita">
+    <form method="dialog"><button class="lb-close" aria-label="Chiudi">×</button></form>
+    <p class="lb-caption"></p>
+  </dialog>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const lb = document.querySelector('.lightbox');
+    const lbImg = document.createElement('img');
+    lb.querySelector('.lb-caption').before(lbImg);
+    const lbCap = lb.querySelector('.lb-caption');
+    document.querySelectorAll('.g-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const img = btn.querySelector('img');
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        lbCap.textContent = btn.closest('figure').querySelector('figcaption').textContent;
+        lb.showModal();
+      });
+    });
+    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  </script>
 </body>
 </html>

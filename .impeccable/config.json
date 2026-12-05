@@ -1,0 +1,44 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "style.css"
+        ],
+        "createdAt": "2026-12-05T21:39:25.234Z",
+        "reason": "Claude triage: border-left marks the temporary yellow [DA COMPLETARE] placeholder notes, meant to be removed when real content arrives"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T21:39:25.249Z",
+        "reason": "Claude triage: border-left marks the temporary yellow [DA COMPLETARE] placeholder notes, meant to be removed when real content arrives"
+      },
+      {
+        "rule": "hero-eyebrow-chip",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T22:27:06.020Z",
+        "reason": "user confirmed: la richiesta del 5/12 chiede esplicitamente il sopratitolo 'DISPENSARIO GASTRONOMICO · ANTIGNANO' sopra il titolo"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T22:27:06.040Z",
+        "reason": "Claude: nell'apertura la foto è al vivo e tocca il filetto inferiore per scelta di impaginazione (layout Rivista scelto dall'utente); il testo ha padding proprio"
+      }
+    ]
+  }
+}

@@ -92,17 +92,9 @@
       </div>
     </section>
 
-    <!-- PERCORSO -->
-    <nav class="percorso" aria-label="Un'ultima pagina da sfogliare">
-      <div class="wrap">
-        <a class="percorso-link" href="@meraviglie-di-gusto">
-          <span class="percorso-testo">
-            <span class="percorso-dove">Capitolo <b>III</b> · Meraviglie di gusto</span>
-            <span class="percorso-titolo">Prima di passare, un'ultima meraviglia.</span>
-            <span class="percorso-frase">La nostra torta di nocciole e lo Zabà di Alberto: certe bontà sono fatte per incontrarsi.</span>
-            <span class="percorso-vai">Sfogliate il diario <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></span>
-          </span>
-          <foto nome="zaba-torta" sizes="(max-width: 900px) 92vw, 32rem" alt="La torta di nocciole incartata con un fiocco bordeaux, accanto alle scatole dello Zabà di Alberto"></foto>
-        </a>
-      </div>
-    </nav>
+    <!-- FINE: l'ultimo capitolo chiude il libro, senza rimandare ad altre pagine -->
+    <div class="fine-libro" data-anim="sfuma">
+      <svg class="disegna" viewBox="0 0 200 32" aria-hidden="true"><use href="#fregio"/></svg>
+      <p class="fine-parola">Fine</p>
+      <a class="link" href="@home">Torna alla copertina</a>
+    </div>

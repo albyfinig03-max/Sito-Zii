@@ -733,8 +733,13 @@ html:not(.js) [data-festa-nessuna] { display: none; }
 .mappa-colline figcaption { text-align: center; font-family: var(--serif); font-style: italic; color: var(--brown-soft); margin-top: .8rem; }
 .invito { padding-block: var(--sezione); text-align: center; }
 .invito p { font-family: var(--serif); font-size: clamp(1.3rem, 2.6vw, 1.75rem); line-height: 1.5; color: var(--brown-900); max-width: 40rem; margin-inline: auto; }
-.invito .firma { margin-top: 1.4rem; }
+.invito .firma { font-family: var(--script); font-size: clamp(2.4rem, 5vw, 3rem); line-height: 1.1; color: var(--bordeaux); margin-top: 1.4rem; }
 .invito svg { width: 150px; height: 60px; color: var(--olive); margin: 0 auto 1.6rem; }
+.invito { padding-bottom: clamp(2rem, 5vw, 3rem); }
+.fine-libro { text-align: center; padding-block: 0 var(--sezione); }
+.fine-libro svg { width: 170px; height: 28px; color: var(--oro); margin: 0 auto 1rem; }
+.fine-parola { font-family: var(--script); font-size: 2.6rem; line-height: 1; color: var(--brown-soft); margin: 0 0 1.2rem; }
+.fine-libro .link { font-family: var(--serif); font-style: italic; font-size: 1rem; }
 
 /* ---------- 6. Stagioni ----------
    stagioni.js scrive su <html> l'attributo data-stagione con il tema della festa attiva.

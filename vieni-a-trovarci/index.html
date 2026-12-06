@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=d505f211">
+  <link rel="stylesheet" href="../style.css?v=e5f701d9">
   <script>document.documentElement.classList.add('js');</script>
   <script src="../assets/js/stagioni.js?v=a5e48160"></script>
   <script src="../assets/js/sito.js?v=a99901c2" defer></script>
@@ -329,20 +329,12 @@
       </div>
     </section>
 
-    <!-- PERCORSO -->
-    <nav class="percorso" aria-label="Un'ultima pagina da sfogliare">
-      <div class="wrap">
-        <a class="percorso-link" href="../meraviglie-di-gusto/">
-          <span class="percorso-testo">
-            <span class="percorso-dove">Capitolo <b>III</b> · Meraviglie di gusto</span>
-            <span class="percorso-titolo">Prima di passare, un'ultima meraviglia.</span>
-            <span class="percorso-frase">La nostra torta di nocciole e lo Zabà di Alberto: certe bontà sono fatte per incontrarsi.</span>
-            <span class="percorso-vai">Sfogliate il diario <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></span>
-          </span>
-          <figure class="foto" data-anim="svela"><span class="cornice"><picture><source type="image/webp" srcset="../assets/foto/webp/zaba-torta-640.webp 640w, ../assets/foto/webp/zaba-torta-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 32rem"><img src="../assets/foto/zaba-torta.jpg" alt="La torta di nocciole incartata con un fiocco bordeaux, accanto alle scatole dello Zabà di Alberto" width="1242" height="1400" loading="lazy" decoding="async"></picture></span></figure>
-        </a>
-      </div>
-    </nav>
+    <!-- FINE: l'ultimo capitolo chiude il libro, senza rimandare ad altre pagine -->
+    <div class="fine-libro" data-anim="sfuma">
+      <svg class="disegna" viewBox="0 0 200 32" aria-hidden="true"><use href="#fregio"/></svg>
+      <p class="fine-parola">Fine</p>
+      <a class="link" href="../">Torna alla copertina</a>
+    </div>
 
   </main>
 

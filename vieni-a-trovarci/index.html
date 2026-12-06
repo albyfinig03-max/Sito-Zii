@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css?v=e5f701d9">
+  <link rel="stylesheet" href="../style.css?v=952dee14">
   <script>document.documentElement.classList.add('js');</script>
   <script src="../assets/js/stagioni.js?v=a5e48160"></script>
   <script src="../assets/js/sito.js?v=a99901c2" defer></script>
@@ -48,7 +48,8 @@
     "streetAddress": "Piazza IV Novembre 1",
     "addressLocality": "Antignano",
     "addressRegion": "AT",
-    "addressCountry": "IT"
+    "addressCountry": "IT",
+    "postalCode": "14010"
   },
   "foundingDate": "2026-07-12",
   "founder": [
@@ -69,6 +70,38 @@
   "areaServed": "Antignano e provincia di Asti",
   "sameAs": [
     "https://www.facebook.com/people/La-Cousinera/61589142561315/"
+  ],
+  "email": "alicedalcol.84@gmail.com",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Thursday"
+      ],
+      "opens": "06:30",
+      "closes": "13:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "06:30",
+      "closes": "19:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Sunday"
+      ],
+      "opens": "07:00",
+      "closes": "13:00"
+    }
   ]
 }
 </script>
@@ -252,23 +285,22 @@
         <div class="scheda" data-anim="sfuma">
           <h2>La Cousinera</h2>
           <ul class="contatti">
-            <li><strong>Indirizzo</strong><span>Piazza IV Novembre, 1<br>Antignano (Asti)</span></li>
+            <li><strong>Indirizzo</strong><span><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia" target="_blank" rel="noopener">Piazza IV Novembre, 1<br>14010 Antignano (Asti)</a></span></li>
             <li><strong>Telefono</strong><span><span class="placeholder-small">[DA COMPLETARE: numero di telefono]</span></span></li>
-            <li><strong>Email</strong><span><span class="placeholder-small">[DA COMPLETARE, se presente]</span></span></li>
+            <li><strong>Email</strong><span><a class="link" href="mailto:alicedalcol.84@gmail.com">alicedalcol.84@gmail.com</a></span></li>
             <li><strong>Facebook</strong><span><a class="link" href="https://www.facebook.com/people/La-Cousinera/61589142561315/" target="_blank" rel="noopener">La Cousinera</a></span></li>
           </ul>
           <div class="orari" id="orari">
             <h3>Orari</h3>
-            <p class="placeholder">[DA COMPLETARE: orari reali di apertura.]</p>
             <table class="hours">
               <tbody>
-                <tr><th scope="row">Lunedì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Martedì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Mercoledì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Giovedì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Venerdì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Sabato</th><td>[orario]</td></tr>
-                <tr><th scope="row">Domenica</th><td>[orario]</td></tr>
+                <tr><th scope="row">Lunedì</th><td>6:30 – 13:00</td></tr>
+                <tr><th scope="row">Martedì</th><td>6:30 – 19:30</td></tr>
+                <tr><th scope="row">Mercoledì</th><td>6:30 – 19:30</td></tr>
+                <tr><th scope="row">Giovedì</th><td>6:30 – 13:00</td></tr>
+                <tr><th scope="row">Venerdì</th><td>6:30 – 19:30</td></tr>
+                <tr><th scope="row">Sabato</th><td>6:30 – 19:30</td></tr>
+                <tr><th scope="row">Domenica</th><td>7:00 – 13:00</td></tr>
               </tbody>
             </table>
           </div>
@@ -280,8 +312,8 @@
             <figure class="foto" data-anim="lato" style="--ritardo:.2s"><button type="button" class="g-btn" data-full="../assets/foto/interno-renna.jpg" aria-label="Ingrandisci: Dentro la bottega"><span class="cornice"><picture><source type="image/webp" srcset="../assets/foto/webp/interno-renna-640.webp 640w, ../assets/foto/webp/interno-renna-1061.webp 1061w" sizes="(max-width: 900px) 56vw, 20rem"><img src="../assets/foto/interno-renna.jpg" alt="Un angolo della bottega addobbato per le feste, con una renna decorativa, la carta da parati a foglie e la credenza con conserve, oli e farine" width="1061" height="1400" loading="lazy" decoding="async"></picture></span></button><figcaption>Dentro la bottega</figcaption></figure>
           </div>
           <div class="mappa" data-anim="sfuma">
-            <iframe title="Mappa di Antignano (AT)" src="https://www.openstreetmap.org/export/embed.html?bbox=8.10%2C44.82%2C8.16%2C44.86&amp;layer=mapnik" loading="lazy"></iframe>
-            <p><a class="vai" href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+IV+Novembre+1+Antignano+AT" target="_blank" rel="noopener"><span>Apri l'indirizzo in Google Maps</span> <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a></p>
+            <iframe title="Mappa: La Cousinera in Piazza IV Novembre 1, Antignano (AT)" src="https://www.google.com/maps?q=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <p><a class="vai" href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia" target="_blank" rel="noopener"><span>Apri l'indirizzo in Google Maps</span> <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a></p>
           </div>
         </div>
       </div>
@@ -332,7 +364,6 @@
     <!-- FINE: l'ultimo capitolo chiude il libro, senza rimandare ad altre pagine -->
     <div class="fine-libro" data-anim="sfuma">
       <svg class="disegna" viewBox="0 0 200 32" aria-hidden="true"><use href="#fregio"/></svg>
-      <p class="fine-parola">Fine</p>
       <a class="link" href="../">Torna alla copertina</a>
     </div>
 
@@ -342,7 +373,7 @@
     <div class="wrap piede-in">
       <div class="piede-marchio">
         <p class="piede-logo">La Cousinera</p>
-        <p>Dispensario Gastronomico<br>Piazza IV Novembre 1, Antignano (AT)</p>
+        <p>Dispensario Gastronomico<br><a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia" target="_blank" rel="noopener">Piazza IV Novembre 1, 14010 Antignano (AT)</a></p>
         <p class="piede-motto">Antignano, il posto più bello del mondo.</p>
       </div>
       <nav class="piede-nav" aria-label="Pagine del sito">

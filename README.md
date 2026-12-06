@@ -13,9 +13,9 @@ con GitHub Pages dal branch `main`: https://albyfinig03-max.github.io/Sito-Zii/
 | `/` | Home | la copertina "La felicità ha il profumo delle cose buone", l'indice del sito, il bancone, un assaggio del diario |
 | `/chi-siamo/` | Chi siamo | la lettera "Piacere, sono Alice!", il passaggio dedicato a Davide, la frase sulla parete |
 | `/gastronomia/` | La gastronomia | pasta fresca, piatti di gastronomia, formaggi, prodotti del territorio, dolci, specialità artigianali |
-| `/meraviglie-di-gusto/` | Meraviglie di gusto | il diario: 01 i croissant (con la sequenza e "La fisica della bontà"), 02 il Burro 1889 Fiandino, 03 torta di nocciole e Zabà di Alberto |
+| `/meraviglie-di-gusto/` | Meraviglie di gusto | il diario: 01 i croissant (con la sequenza e "La fisica della bontà"), 02 il Burro 1889 Fiandino, 03 torta di nocciole e Zabà di Alberto Marchetti |
 | `/festivita/` | Festività | "Ogni festa ha il suo sapore" e le proposte della festa attiva (ora Natale) |
-| `/parlano-di-noi/` | Parlano di noi | l'articolo di Renato Dutto, trascritto fedelmente |
+| `/parlano-di-noi/` | Parlano di noi | l'articolo di Renato Dutto |
 | `/vieni-a-trovarci/` | Vieni a trovarci | indirizzo, contatti, orari, mappa, le colline intorno ad Antignano, l'invito finale |
 
 Ogni pagina finisce con un "percorso": un invito, con foto, verso un altro capitolo.

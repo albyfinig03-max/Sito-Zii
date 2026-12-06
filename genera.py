@@ -46,7 +46,7 @@ PAGINE = [
      "og": "piatti-dallalto"},
     {"slug": "meraviglie-di-gusto", "voce": "Meraviglie di gusto", "num": "III",
      "titolo": "Meraviglie di gusto · L'ingrediente segreto è la meraviglia · La Cousinera",
-     "descrizione": "Il diario gastronomico della Cousinera: la lavorazione dei nostri croissant al burro, il Burro 1889 delle Fattorie Fiandino e la torta di nocciole con lo Zabà di Alberto.",
+     "descrizione": "Il diario gastronomico della Cousinera: la lavorazione dei nostri croissant al burro, il Burro 1889 delle Fattorie Fiandino e la torta di nocciole con lo Zabà di Alberto Marchetti.",
      "og": "croissant-2-forma"},
     {"slug": "festivita", "voce": "Festività", "num": "IV",
      "titolo": "Festività · Ogni festa ha il suo sapore · Cesti natalizi ad Antignano · La Cousinera",

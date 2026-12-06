@@ -1,12 +1,14 @@
 # Registro delle modifiche
 
 Tutte le modifiche al sito di La Cousinera, in ordine, con la pull request che le ha portate online.
-Ogni PR è stata unita su `main` e pubblicata da GitHub Pages: https://albyfinig03-max.github.io/Sito-Zii/
+Ogni PR è stata unita su `main` e pubblicata da GitHub Pages: https://cousinera.it
 
 ## 6 dicembre 2026
 
 | PR | Cosa è cambiato |
 |---|---|
+| [#16](https://github.com/albyfinig03-max/Sito-Zii/pull/16) | Il sito passa al dominio **cousinera.it** (DNS su Cloudflare, pagine su GitHub Pages): aggiornati indirizzo canonico, sitemap, robots.txt e dati per Google |
+| [#15](https://github.com/albyfinig03-max/Sito-Zii/pull/15) | Registro delle modifiche, istruzioni per il dominio, PNG originali esclusi da git |
 | [#14](https://github.com/albyfinig03-max/Sito-Zii/pull/14) | Testi ritoccati in home, gastronomia e chi siamo; parole in rosso dei titoli in corsivo; foto di Davide e foto di Alice e Davide al taglio del nastro; capolettera più piccola; "Zabà di Alberto Marchetti"; palline di Natale in Festività e rametto di abete ridisegnato; tolti i riferimenti all'articolo "originale" |
 | [#13](https://github.com/albyfinig03-max/Sito-Zii/pull/13) | P. IVA 01778670057 nel piè di pagina; tolta la riga del telefono (il negozio non ne ha uno) |
 | [#12](https://github.com/albyfinig03-max/Sito-Zii/pull/12) | Orari reali, email, indirizzo con CAP 14010 collegato a Google Maps, mappa Google; rametto di salvia ridisegnato; tolta la parola "Fine" |

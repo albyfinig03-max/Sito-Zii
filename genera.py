@@ -27,7 +27,7 @@ RADICE = Path(__file__).parent
 SORGENTE = RADICE / "_sorgente"
 FOTO = RADICE / "assets" / "foto"
 WEBP = FOTO / "webp"
-URL_SITO = "https://albyfinig03-max.github.io/Sito-Zii/"
+URL_SITO = "https://cousinera.it/"
 LARGHEZZE = (640, 1100)
 
 # Ordine del menu e del percorso tra le pagine

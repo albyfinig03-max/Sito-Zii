@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://albyfinig03-max.github.io/Sito-Zii/</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
+  <url><loc>https://albyfinig03-max.github.io/Sito-Zii/</loc></url>
+  <url><loc>https://albyfinig03-max.github.io/Sito-Zii/chi-siamo/</loc></url>
+  <url><loc>https://albyfinig03-max.github.io/Sito-Zii/gastronomia/</loc></url>
+  <url><loc>https://albyfinig03-max.github.io/Sito-Zii/meraviglie-di-gusto/</loc></url>
+  <url><loc>https://albyfinig03-max.github.io/Sito-Zii/festivita/</loc></url>
+  <url><loc>https://albyfinig03-max.github.io/Sito-Zii/parlano-di-noi/</loc></url>
+  <url><loc>https://albyfinig03-max.github.io/Sito-Zii/vieni-a-trovarci/</loc></url>
 </urlset>

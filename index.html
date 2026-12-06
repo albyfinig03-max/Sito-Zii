@@ -3,521 +3,348 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>La Cousinera · Dispensario Gastronomico ad Antignano (AT) · Pasta fresca, gastronomia e formaggi</title>
-  <meta name="description" content="La Cousinera è il Dispensario Gastronomico di Antignano, in provincia di Asti: pasta fresca, gastronomia da asporto, formaggi selezionati, croissant al burro e prodotti tipici piemontesi. Piazza IV Novembre 1.">
+  <title>La Cousinera · Dispensario Gastronomico ad Antignano (AT)</title>
+  <meta name="description" content="La Cousinera, il Dispensario Gastronomico di Alice e Davide ad Antignano (AT): pasta fresca, gastronomia da asporto, formaggi selezionati, croissant al burro e prodotti tipici piemontesi.">
   <link rel="canonical" href="https://albyfinig03-max.github.io/Sito-Zii/">
   <meta name="theme-color" content="#faf6ef">
+  <meta name="view-transition" content="same-origin">
 
-  <!-- Open Graph: anteprima quando il sito viene condiviso -->
+  <!-- Anteprima quando la pagina viene condivisa -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
   <meta property="og:site_name" content="La Cousinera">
-  <meta property="og:title" content="La Cousinera · La felicità ha il profumo delle cose buone">
-  <meta property="og:description" content="Dispensario Gastronomico ad Antignano (AT): pasta fresca, gastronomia, formaggi e sapori del territorio piemontese.">
+  <meta property="og:title" content="La Cousinera · Dispensario Gastronomico ad Antignano (AT)">
+  <meta property="og:description" content="La Cousinera, il Dispensario Gastronomico di Alice e Davide ad Antignano (AT): pasta fresca, gastronomia da asporto, formaggi selezionati, croissant al burro e prodotti tipici piemontesi.">
   <meta property="og:url" content="https://albyfinig03-max.github.io/Sito-Zii/">
   <meta property="og:image" content="https://albyfinig03-max.github.io/Sito-Zii/assets/foto/vetrina-chiesa.jpg">
-  <meta property="og:image:alt" content="La vetrina della Cousinera in piazza ad Antignano, con la chiesa riflessa nel vetro">
   <meta name="twitter:card" content="summary_large_image">
 
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Great+Vibes&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./style.css">
   <script>document.documentElement.classList.add('js');</script>
-
-  <!-- Dati strutturati per i motori di ricerca (attività locale) -->
+  <script src="./assets/js/stagioni.js"></script>
+  <script src="./assets/js/sito.js" defer></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": ["Store", "FoodEstablishment"],
-    "name": "La Cousinera",
-    "alternateName": "La Cousinera · Dispensario Gastronomico",
-    "description": "Dispensario Gastronomico ad Antignano (AT): pasta fresca, gastronomia da asporto, formaggi selezionati, croissant al burro e prodotti tipici del territorio piemontese.",
-    "url": "https://albyfinig03-max.github.io/Sito-Zii/",
-    "image": [
-      "https://albyfinig03-max.github.io/Sito-Zii/assets/foto/vetrina-chiesa.jpg",
-      "https://albyfinig03-max.github.io/Sito-Zii/assets/foto/alice-al-banco.jpg",
-      "https://albyfinig03-max.github.io/Sito-Zii/assets/foto/piatti-dallalto.jpg"
-    ],
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Piazza IV Novembre 1",
-      "addressLocality": "Antignano",
-      "addressRegion": "AT",
-      "addressCountry": "IT"
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Store",
+    "FoodEstablishment"
+  ],
+  "name": "La Cousinera",
+  "alternateName": "La Cousinera · Dispensario Gastronomico",
+  "description": "Il Dispensario Gastronomico di Alice Dal Col e Davide Cannella ad Antignano (AT): pasta fresca, gastronomia da asporto, formaggi selezionati, croissant al burro e prodotti tipici del territorio piemontese.",
+  "url": "https://albyfinig03-max.github.io/Sito-Zii/",
+  "image": [
+    "https://albyfinig03-max.github.io/Sito-Zii/assets/foto/vetrina-chiesa.jpg",
+    "https://albyfinig03-max.github.io/Sito-Zii/assets/foto/alice-al-banco.jpg",
+    "https://albyfinig03-max.github.io/Sito-Zii/assets/foto/piatti-dallalto.jpg"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Piazza IV Novembre 1",
+    "addressLocality": "Antignano",
+    "addressRegion": "AT",
+    "addressCountry": "IT"
+  },
+  "foundingDate": "2026-07-12",
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Alice Dal Col"
     },
-    "foundingDate": "2026-07-12",
-    "founder": [
-      { "@type": "Person", "name": "Alice Dal Col" },
-      { "@type": "Person", "name": "Davide Cannella" }
-    ],
-    "servesCuisine": ["Piemontese", "Pasta fresca", "Gastronomia da asporto"],
-    "areaServed": "Antignano e provincia di Asti",
-    "sameAs": ["https://www.facebook.com/people/La-Cousinera/61589142561315/"]
-  }
-  </script>
+    {
+      "@type": "Person",
+      "name": "Davide Cannella"
+    }
+  ],
+  "servesCuisine": [
+    "Piemontese",
+    "Pasta fresca",
+    "Gastronomia da asporto"
+  ],
+  "areaServed": "Antignano e provincia di Asti",
+  "sameAs": [
+    "https://www.facebook.com/people/La-Cousinera/61589142561315/"
+  ]
+}
+</script>
 </head>
-<body>
+<body data-pagina="home">
 
+  <!-- Illustrazioni a tratto, riutilizzabili con <svg><use href="#nome"/></svg>.
+       I tratti hanno pathLength="1": così con la classe "disegna" si tracciano da soli. -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <!-- Fregio tipografico classico: filetto, losanga centrale e volute simmetriche -->
     <symbol id="fregio" viewBox="0 0 200 32">
       <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M10 16 H70"/><path d="M130 16 H190"/>
-        <path d="M93 16 C88 15 85 9 80 9 C76 9 75 13 78 14 C80 15 81 13 80 12"/>
-        <path d="M93 16 C88 17 85 23 80 23 C76 23 75 19 78 18 C80 17 81 19 80 20"/>
-        <path d="M107 16 C112 15 115 9 120 9 C124 9 125 13 122 14 C120 15 119 13 120 12"/>
-        <path d="M107 16 C112 17 115 23 120 23 C124 23 125 19 122 18 C120 17 119 19 120 20"/>
+        <path pathLength="1" d="M10 16 H70"/><path pathLength="1" d="M130 16 H190"/>
+        <path pathLength="1" d="M93 16 C88 15 85 9 80 9 C76 9 75 13 78 14 C80 15 81 13 80 12"/>
+        <path pathLength="1" d="M93 16 C88 17 85 23 80 23 C76 23 75 19 78 18 C80 17 81 19 80 20"/>
+        <path pathLength="1" d="M107 16 C112 15 115 9 120 9 C124 9 125 13 122 14 C120 15 119 13 120 12"/>
+        <path pathLength="1" d="M107 16 C112 17 115 23 120 23 C124 23 125 19 122 18 C120 17 119 19 120 20"/>
       </g>
-      <g fill="currentColor">
+      <g fill="currentColor" class="riempi">
         <path d="M100 9 L105.5 16 L100 23 L94.5 16Z"/>
         <circle cx="5" cy="16" r="1.7"/><circle cx="195" cy="16" r="1.7"/>
         <circle cx="73.5" cy="16" r="1.2"/><circle cx="126.5" cy="16" r="1.2"/>
       </g>
     </symbol>
-    <!-- Rametto botanico, ispirato alle foglie e alle bacche del logo in vetrina -->
+    <!-- rametto con bacche, ispirato al logo in vetrina -->
     <symbol id="ramo" viewBox="0 0 160 64">
       <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
-        <path d="M6 54 C40 46 78 34 154 10"/>
-        <path d="M58 40 C60 30 66 24 74 20"/><path d="M104 27 C104 18 110 12 118 9"/>
+        <path pathLength="1" d="M6 54 C40 46 78 34 154 10"/>
+        <path pathLength="1" d="M58 40 C60 30 66 24 74 20"/><path pathLength="1" d="M104 27 C104 18 110 12 118 9"/>
+        <path pathLength="1" d="M30 48 C28 38 34 30 44 28 C44 38 38 46 30 48Z"/>
+        <path pathLength="1" d="M36 50 C44 56 54 56 60 50 C52 44 42 45 36 50Z"/>
+        <path pathLength="1" d="M80 37 C82 27 90 22 100 22 C96 32 88 37 80 37Z"/>
+        <path pathLength="1" d="M86 40 C94 46 104 45 110 39 C102 34 92 35 86 40Z"/>
+        <path pathLength="1" d="M126 20 C130 12 138 9 146 10 C142 18 134 21 126 20Z"/>
       </g>
-      <g fill="currentColor">
-        <path d="M30 48 C28 38 34 30 44 28 C44 38 38 46 30 48Z" opacity=".85"/>
-        <path d="M36 50 C44 56 54 56 60 50 C52 44 42 45 36 50Z" opacity=".6"/>
-        <path d="M80 37 C82 27 90 22 100 22 C96 32 88 37 80 37Z" opacity=".85"/>
-        <path d="M86 40 C94 46 104 45 110 39 C102 34 92 35 86 40Z" opacity=".6"/>
-        <path d="M126 20 C130 12 138 9 146 10 C142 18 134 21 126 20Z" opacity=".85"/>
+      <g fill="currentColor" class="riempi">
+        <path d="M30 48 C28 38 34 30 44 28 C44 38 38 46 30 48Z" opacity=".55"/>
+        <path d="M80 37 C82 27 90 22 100 22 C96 32 88 37 80 37Z" opacity=".55"/>
+        <path d="M126 20 C130 12 138 9 146 10 C142 18 134 21 126 20Z" opacity=".55"/>
         <circle cx="75" cy="19" r="3"/><circle cx="69" cy="16" r="2.3"/><circle cx="119" cy="8" r="2.6"/>
       </g>
     </symbol>
+    <!-- foglie di salvia -->
+    <symbol id="salvia" viewBox="0 0 80 124">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <path pathLength="1" d="M40 120 C40 92 41 62 44 22"/>
+        <path pathLength="1" d="M41 94 C24 90 13 76 13 60 C28 64 38 77 41 94Z"/>
+        <path pathLength="1" d="M42 74 C58 68 67 54 67 38 C52 44 44 57 42 74Z"/>
+        <path pathLength="1" d="M43 54 C30 48 23 35 25 22 C36 30 42 41 43 54Z"/>
+        <path pathLength="1" d="M44 32 C50 24 52 13 50 4 C44 12 42 22 44 32Z"/>
+        <path pathLength="1" d="M41 94 C32 84 24 74 18 64" opacity=".5"/>
+        <path pathLength="1" d="M42 74 C50 64 57 54 63 43" opacity=".5"/>
+      </g>
+      <g fill="currentColor" class="riempi" opacity=".22">
+        <path d="M41 94 C24 90 13 76 13 60 C28 64 38 77 41 94Z"/>
+        <path d="M42 74 C58 68 67 54 67 38 C52 44 44 57 42 74Z"/>
+        <path d="M43 54 C30 48 23 35 25 22 C36 30 42 41 43 54Z"/>
+        <path d="M44 32 C50 24 52 13 50 4 C44 12 42 22 44 32Z"/>
+      </g>
+    </symbol>
+    <!-- spiga di grano -->
+    <symbol id="spiga" viewBox="0 0 60 150">
+      <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+        <path pathLength="1" d="M30 148 C29 120 30 86 31 26"/>
+        <path pathLength="1" d="M30 44 C22 38 20 28 24 20 C30 26 32 36 30 44Z"/>
+        <path pathLength="1" d="M31 44 C39 38 41 28 37 20 C31 26 29 36 31 44Z"/>
+        <path pathLength="1" d="M30 62 C22 56 20 46 24 38 C30 44 32 54 30 62Z"/>
+        <path pathLength="1" d="M31 62 C39 56 41 46 37 38 C31 44 29 54 31 62Z"/>
+        <path pathLength="1" d="M30 80 C22 74 20 64 24 56 C30 62 32 72 30 80Z"/>
+        <path pathLength="1" d="M31 80 C39 74 41 64 37 56 C31 62 29 72 31 80Z"/>
+        <path pathLength="1" d="M30 98 C22 92 20 82 24 74 C30 80 32 90 30 98Z"/>
+        <path pathLength="1" d="M31 98 C39 92 41 82 37 74 C31 80 29 90 31 98Z"/>
+        <path pathLength="1" d="M31 26 C31 16 30 8 28 2 M24 20 C20 12 16 6 12 2 M37 20 C41 12 45 6 49 2"/>
+      </g>
+    </symbol>
+    <!-- nocciola -->
+    <symbol id="nocciola" viewBox="0 0 80 84">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <path pathLength="1" d="M40 80 C21 80 13 64 15 48 C17 35 27 28 40 28 C53 28 63 35 65 48 C67 64 59 80 40 80Z"/>
+        <path pathLength="1" d="M15 44 C17 28 28 17 40 15 C52 17 63 28 65 44 C58 37 49 33 40 33 C31 33 22 37 15 44Z"/>
+        <path pathLength="1" d="M40 15 C40 10 42 6 46 3"/>
+        <path pathLength="1" d="M28 50 C30 60 33 68 38 74" opacity=".45"/>
+      </g>
+      <g fill="currentColor" class="riempi" opacity=".18">
+        <path d="M15 44 C17 28 28 17 40 15 C52 17 63 28 65 44 C58 37 49 33 40 33 C31 33 22 37 15 44Z"/>
+      </g>
+    </symbol>
+    <!-- mattarello -->
+    <symbol id="mattarello" viewBox="0 0 170 40">
+      <g fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+        <path pathLength="1" d="M34 11 H136 C142 11 145 15 145 20 C145 25 142 29 136 29 H34 C28 29 25 25 25 20 C25 15 28 11 34 11Z"/>
+        <path pathLength="1" d="M25 20 C16 20 10 18 5 18 C3 18 2 19 2 20 C2 21 3 22 5 22 C10 22 16 20 25 20"/>
+        <path pathLength="1" d="M145 20 C154 20 160 18 165 18 C167 18 168 19 168 20 C168 21 167 22 165 22 C160 22 154 20 145 20"/>
+        <path pathLength="1" d="M50 15 C70 14 90 16 120 15 M60 25 C80 24 100 26 128 24" opacity=".4"/>
+      </g>
+    </symbol>
+    <!-- rametto di abete, per le feste -->
+    <symbol id="abete" viewBox="0 0 170 70">
+      <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+        <path pathLength="1" d="M6 62 C50 50 100 36 164 12"/>
+        <path pathLength="1" d="M20 58 L14 46 M20 58 L26 68 M34 54 L28 41 M34 54 L42 64 M48 50 L43 36 M48 50 L57 60 M62 46 L58 31 M62 46 L72 55 M76 41 L73 26 M76 41 L87 49 M90 36 L88 21 M90 36 L101 43 M104 31 L103 16 M104 31 L115 37 M118 26 L118 11 M118 26 L129 31 M132 21 L133 7 M132 21 L143 24 M146 16 L148 3 M146 16 L157 17"/>
+      </g>
+      <g fill="currentColor" class="riempi"><circle cx="58" cy="58" r="3.2"/><circle cx="64" cy="62" r="2.6"/><circle cx="112" cy="40" r="2.8"/></g>
+    </symbol>
+    <!-- freccia sottile per i collegamenti -->
+    <symbol id="freccia" viewBox="0 0 40 16">
+      <path d="M1 8 H37 M30 2 C32 5 34 7 38 8 C34 9 32 11 30 14" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
   </svg>
 
-  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <a class="salta" href="#contenuto">Vai al contenuto</a>
 
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="logo" href="#top" aria-label="La Cousinera, torna all'inizio">
+  <header class="testata">
+    <div class="wrap testata-in">
+      <a class="logo" href="./" aria-label="La Cousinera, torna alla home">
         <span class="logo-script">La Cousinera</span>
         <span class="logo-sub">Dispensario Gastronomico</span>
       </a>
       <nav class="nav" aria-label="Menu principale">
-        <a href="#alice">Alice</a>
-        <a href="#cucina">La cucina</a>
-        <a href="#racconti">Racconti</a>
-        <a href="#territorio">Territorio</a>
-        <a href="#occasioni" data-stagionale>Natale</a>
-        <a href="#contatti">Contatti</a>
+        <a href="./" aria-current="page">Home</a>
+<a href="./chi-siamo/">Chi siamo</a>
+<a href="./gastronomia/">La gastronomia</a>
+<a href="./meraviglie-di-gusto/">Meraviglie di gusto</a>
+<a href="./festivita/">Festività</a>
+<a href="./parlano-di-noi/">Parlano di noi</a>
+<a href="./vieni-a-trovarci/">Vieni a trovarci</a>
       </nav>
+      <button type="button" class="menu-apri" aria-expanded="false" aria-controls="indice">
+        <span class="menu-testo">Menu</span>
+        <span class="menu-icona" aria-hidden="true"><i></i><i></i></span>
+      </button>
     </div>
   </header>
 
-  <main id="top">
+  <!-- Menu per il telefono: l'indice di un ricettario -->
+  <div class="indice" id="indice" role="dialog" aria-modal="true" aria-label="Indice del sito" hidden>
+    <div class="indice-carta" tabindex="-1">
+      <div class="indice-alto">
+        <p class="indice-titolo">Indice</p>
+        <button type="button" class="indice-chiudi">Chiudi</button>
+      </div>
+      <ol class="indice-lista">
+        <li><a href="./" aria-current="page"><span class="indice-num">·</span><span class="indice-voce">Home</span></a></li>
+<li><a href="./chi-siamo/"><span class="indice-num">I</span><span class="indice-voce">Chi siamo</span></a></li>
+<li><a href="./gastronomia/"><span class="indice-num">II</span><span class="indice-voce">La gastronomia</span></a></li>
+<li><a href="./meraviglie-di-gusto/"><span class="indice-num">III</span><span class="indice-voce">Meraviglie di gusto</span></a></li>
+<li><a href="./festivita/"><span class="indice-num">IV</span><span class="indice-voce">Festività</span></a></li>
+<li><a href="./parlano-di-noi/"><span class="indice-num">V</span><span class="indice-voce">Parlano di noi</span></a></li>
+<li><a href="./vieni-a-trovarci/"><span class="indice-num">VI</span><span class="indice-voce">Vieni a trovarci</span></a></li>
+      </ol>
+      <svg class="indice-ramo disegna" aria-hidden="true"><use href="#ramo"/></svg>
+      <p class="indice-piede">Piazza IV Novembre 1 · Antignano (AT)</p>
+    </div>
+  </div>
 
-    <!-- APERTURA -->
-    <section class="hero" id="contenuto">
-      <div class="hero-inner">
-        <div class="hero-text">
-          <p class="sopratitolo">Dispensario Gastronomico · Antignano</p>
-          <h1>La felicità ha il <em>profumo</em> delle cose buone.</h1>
-          <svg class="fregio" aria-hidden="true"><use href="#fregio"/></svg>
-          <p class="lead">Ci sono profumi che riportano a casa, sapori che custodiscono ricordi e piccoli piaceri capaci di trasformare una giornata. La Cousinera nasce dall'amore per tutto questo: dalla passione per la cucina, dalla ricerca delle materie prime e dal desiderio di portare sulla vostra tavola qualcosa di speciale.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#cucina">Scopri la nostra cucina</a>
-            <a class="btn btn-ghost" href="#contatti">Vieni a trovarci</a>
+  <main id="contenuto">
+
+    <!-- COPERTINA -->
+    <section class="copertina" aria-labelledby="titolo-pagina">
+      <div class="wrap">
+        <div class="copertina-libro">
+          <div class="copertina-testo">
+            <h1 id="titolo-pagina" class="entra" style="--ritardo:.15s">La felicità ha il <em>profumo</em> delle cose buone.</h1>
+            <svg class="copertina-ramo" viewBox="0 0 160 64" aria-hidden="true"><use href="#ramo"/></svg>
+            <p class="lead entra" style="--ritardo:.45s">Benvenuti nel nostro piccolo mondo. Siamo Alice e Davide, e nel cuore di Antignano abbiamo aperto una bottega dove custodire i profumi di casa: la pasta fresca, i piatti della tradizione, i formaggi scelti con cura e qualche meraviglia appena sfornata.</p>
+            <div class="azioni entra" style="--ritardo:.65s">
+              <a class="btn btn-pieno" href="./gastronomia/">Entrate in bottega <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a>
+              <a class="btn btn-linea" href="./vieni-a-trovarci/">Dove siamo</a>
+            </div>
           </div>
+          <figure class="foto copertina-foto" data-anim="nessuna"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/vetrina-chiesa-640.webp 640w, ./assets/foto/webp/vetrina-chiesa-1069.webp 1069w" sizes="(max-width: 900px) 92vw, 40vw"><img src="./assets/foto/vetrina-chiesa.jpg" alt="La vetrina della Cousinera ad Antignano, con la scritta in corsivo, una ghirlanda di fiori secchi, le zucche e la chiesa del paese riflessa nel vetro" width="1069" height="1400" fetchpriority="high" decoding="async"></picture></span></figure>
+          <p class="copertina-editore entra" style="--ritardo:.9s"><span>Dispensario Gastronomico</span><span>Piazza IV Novembre 1 · Antignano (Asti)</span><span>dal 12 luglio 2026</span></p>
         </div>
-        <figure class="hero-photo">
-          <img src="assets/foto/vetrina-chiesa.jpg" alt="La vetrina della Cousinera ad Antignano, con la scritta in corsivo, una ghirlanda di fiori secchi, le zucche e la chiesa del paese riflessa nel vetro" width="1069" height="1400" fetchpriority="high">
-          <figcaption>La vetrina in piazza IV Novembre</figcaption>
-        </figure>
       </div>
     </section>
 
-    <!-- ALICE: il volto dietro la Cousinera, impaginato come un ritratto di rivista -->
-    <section id="alice" class="section storia">
-      <div class="wrap storia-grid">
-        <figure class="storia-foto reveal">
-          <img src="assets/foto/alice-al-banco.jpg" alt="Alice Dal Col sorride mentre lavora al banco della Cousinera; sulla parete alle sue spalle la scritta «Ti amo e ti adoro come la salsa al pomodoro»" width="1120" height="1400" loading="lazy">
-          <figcaption>Alice al banco della Cousinera</figcaption>
-        </figure>
-
-        <article class="storia-testo reveal">
-          <p class="dateline">Alice Dal Col · dal 12 luglio 2026 ad Antignano</p>
-          <h2>Le cose belle nascono dalla passione.</h2>
-          <p class="standfirst">Per Alice il cibo non è soltanto una professione. È un mondo da esplorare, una fonte inesauribile di curiosità e un modo per trasmettere emozioni.</p>
-          <div class="storia-corpo">
-            <p>Le piace raccontare ciò che accade dietro una preparazione, scoprire il perché delle piccole magie della cucina e condividere l'entusiasmo per un ingrediente particolarmente buono.</p>
-            <blockquote class="pullquote"><p>Senza cibo non c'è amore.</p></blockquote>
-            <p>È questa passione, fatta di ricerca, sorrisi e attenzione ai dettagli, che Alice porta ogni giorno dentro La Cousinera, il progetto nato insieme a <strong>Davide Cannella</strong>.</p>
-          </div>
-          <p class="firma">Alice e Davide</p>
-        </article>
+    <!-- Avviso stagionale: compare solo quando la festa è attiva in assets/js/stagioni.js -->
+    <div class="avviso-festa" data-festa="natale">
+      <div class="wrap">
+        <a href="./festivita/">
+          <svg class="ornamento" viewBox="0 0 170 70" aria-hidden="true"><use href="#abete"/></svg>
+          <p>Natale si avvicina: <i>cesti, pacchi e scatole regalo su prenotazione.</i></p>
+          <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg>
+        </a>
       </div>
-    </section>
+    </div>
 
-    <!-- LA NOSTRA FILOSOFIA -->
-    <section class="filosofia" aria-labelledby="filosofia-titolo">
-      <div class="wrap filosofia-grid reveal">
-        <h2 id="filosofia-titolo">La qualità non è un dettaglio. <em>È una scelta quotidiana.</em></h2>
+    <!-- SOMMARIO: l'indice del libro, con le foto che affiorano al passaggio del mouse -->
+    <section class="sommario" aria-labelledby="sommario-titolo">
+      <div class="wrap sommario-in">
         <div>
-          <p>Crediamo che la bontà di un piatto inizi molto prima di arrivare in tavola: dalla scelta degli ingredienti, dalla curiosità di scoprire nuovi sapori e dal rispetto per le tradizioni.</p>
-          <p>Ci piace conoscere la storia di ciò che scegliamo, apprezzarne le caratteristiche e valorizzarne ogni sfumatura. Dalla selezione dei formaggi alle preparazioni della nostra gastronomia, ogni scelta nasce dallo stesso desiderio: offrirvi il meglio, con cura e passione.</p>
+          <div class="sommario-testa" data-anim="sfuma">
+            <h2 id="sommario-titolo">Ci sono sapori che non si <em>dimenticano</em>.</h2>
+            <p>Abbiamo immaginato queste pagine come un ricettario da sfogliare con calma. Ogni capitolo racconta un pezzetto di noi: da dove siamo partiti, cosa trovate al bancone, le piccole meraviglie che ci piace scoprire.</p>
+          </div>
+          <ol class="sommario-lista" data-anim="sfuma" style="--ritardo:.15s">
+            <li><a href="./chi-siamo/"><span class="sommario-num">I</span><span class="sommario-titolo">Chi siamo</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Una lettera per raccontarvi come è nato il nostro sogno.</span></a></li>
+            <li><a href="./gastronomia/"><span class="sommario-num">II</span><span class="sommario-titolo">La gastronomia</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Pasta fresca, piatti pronti, formaggi e dolci: una passeggiata davanti al bancone.</span></a></li>
+            <li><a href="./meraviglie-di-gusto/"><span class="sommario-num">III</span><span class="sommario-titolo">Meraviglie di gusto</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Il nostro diario: la sfoglia dei croissant, i burri aromatici, gli abbinamenti del cuore.</span></a></li>
+            <li><a href="./festivita/"><span class="sommario-num">IV</span><span class="sommario-titolo">Festività</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Ogni festa ha il suo sapore, e noi amiamo prepararla con voi.</span></a></li>
+            <li><a href="./parlano-di-noi/"><span class="sommario-num">V</span><span class="sommario-titolo">Parlano di noi</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">L'articolo di Renato Dutto sulla nostra inaugurazione.</span></a></li>
+            <li><a href="./vieni-a-trovarci/"><span class="sommario-num">VI</span><span class="sommario-titolo">Vieni a trovarci</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Piazza IV Novembre 1, Antignano: vi aspettiamo in bottega.</span></a></li>
+          </ol>
+        </div>
+        <div class="sommario-finestra" aria-hidden="true">
+          <figure class="foto" data-anim="nessuna"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/vetrina-piatti-640.webp 640w, ./assets/foto/webp/vetrina-piatti-1060.webp 1060w" sizes="30vw"><img src="./assets/foto/vetrina-piatti.jpg" alt="" width="1060" height="1400" loading="lazy" decoding="async"></picture></span></figure>
+          <figure class="foto" data-anim="nessuna"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/alice-al-banco-640.webp 640w, ./assets/foto/webp/alice-al-banco-1100.webp 1100w" sizes="30vw"><img src="./assets/foto/alice-al-banco.jpg" alt="" width="1120" height="1400" loading="lazy" decoding="async"></picture></span></figure>
+          <figure class="foto" data-anim="nessuna"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/piatti-dallalto-640.webp 640w, ./assets/foto/webp/piatti-dallalto-1100.webp 1100w" sizes="30vw"><img src="./assets/foto/piatti-dallalto.jpg" alt="" width="1400" height="908" loading="lazy" decoding="async"></picture></span></figure>
+          <figure class="foto" data-anim="nessuna"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/croissant-2-forma-640.webp 640w, ./assets/foto/webp/croissant-2-forma-1100.webp 1100w" sizes="30vw"><img src="./assets/foto/croissant-2-forma.jpg" alt="" width="1200" height="1200" loading="lazy" decoding="async"></picture></span></figure>
+          <figure class="foto" data-anim="nessuna"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/scaffale-natale-640.webp 640w, ./assets/foto/webp/scaffale-natale-1100.webp 1100w" sizes="30vw"><img src="./assets/foto/scaffale-natale.jpg" alt="" width="1120" height="1400" loading="lazy" decoding="async"></picture></span></figure>
+          <figure class="foto" data-anim="nessuna"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/articolo-renato-dutto-anteprima-640.webp 640w, ./assets/foto/webp/articolo-renato-dutto-anteprima-900.webp 900w" sizes="30vw"><img src="./assets/foto/articolo-renato-dutto-anteprima.jpg" alt="" width="900" height="600" loading="lazy" decoding="async"></picture></span></figure>
+          <figure class="foto" data-anim="nessuna"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/vetrina-verticale-640.webp 640w, ./assets/foto/webp/vetrina-verticale-645.webp 645w" sizes="30vw"><img src="./assets/foto/vetrina-verticale.jpg" alt="" width="645" height="1400" loading="lazy" decoding="async"></picture></span></figure>
         </div>
       </div>
     </section>
 
-    <!-- LA NOSTRA CUCINA: tre piccoli racconti -->
-    <section id="cucina" class="section specialita">
+    <!-- FASCIA: il bancone -->
+    <section class="fascia" aria-labelledby="fascia-titolo">
+      <div class="fascia-largo">
+        <figure class="foto" data-anim="lato"><span class="cornice" data-parallax><picture><source type="image/webp" srcset="./assets/foto/webp/bancone-640.webp 640w, ./assets/foto/webp/bancone-1100.webp 1100w" sizes="100vw"><img src="./assets/foto/bancone.jpg" alt="Il bancone della gastronomia con formaggi, salumi, grissini e piatti pronti sotto le lampade" width="1400" height="1050" loading="lazy" decoding="async"></picture></span></figure>
+        <div class="fascia-testo" data-anim="sfuma" style="--ritardo:.4s">
+          <h2 id="fascia-titolo">Le cose buone sanno di <em>casa</em>.</h2>
+          <p>Non serve sempre una grande occasione per apparecchiare la tavola con qualcosa di speciale. Al nostro bancone trovate ogni giorno qualcosa di buono da portare a casa.</p>
+          <a class="vai" href="./gastronomia/"><span>Scoprite la nostra gastronomia</span> <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- UN PICCOLO RACCONTO: verso il diario -->
+    <section class="sezione">
+      <div class="wrap racconto-home">
+        <figure class="foto passe" data-anim="cornice"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/croissant-1-sfoglia-640.webp 640w, ./assets/foto/webp/croissant-1-sfoglia-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 34rem"><img src="./assets/foto/croissant-1-sfoglia.jpg" alt="Un mattarello di legno sulla pasta sfoglia appena stesa, su un piano d&#x27;acciaio infarinato" width="1200" height="1174" loading="lazy" decoding="async"></picture></span><figcaption>La sfoglia dei nostri croissant</figcaption></figure>
+        <div class="racconto-home-testo" data-anim="sfuma" style="--ritardo:.2s">
+          <svg class="spiga ondeggia" viewBox="0 0 60 150" aria-hidden="true"><use href="#spiga"/></svg>
+          <h2>Il tempo delle cose fatte <em>bene</em>.</h2>
+          <p>Una sfoglia stesa con il mattarello, le pieghe, la pazienza, l'attesa davanti al forno. Ci piace raccontarvi cosa succede prima che una cosa buona arrivi in vetrina, perché è lì che si nasconde gran parte della meraviglia.</p>
+          <a class="vai" href="./meraviglie-di-gusto/"><span>Sfogliate il nostro diario</span> <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERCORSO -->
+    <nav class="percorso" aria-label="Prossimo capitolo">
       <div class="wrap">
-        <div class="section-head reveal">
-          <h2>C'è un po' di magia in ogni preparazione.</h2>
-          <svg class="fregio" aria-hidden="true"><use href="#fregio"/></svg>
-          <p class="section-lead">Il profumo che si diffonde nella bottega, la consistenza di un impasto, la delicatezza di un ingrediente e l'attesa davanti al forno. Piccoli gesti che insieme danno vita a qualcosa di speciale, perché il piacere del cibo comincia ancora prima del primo assaggio.</p>
-        </div>
-
-        <div class="cat reveal">
-          <div class="cat-testo">
-            <h3><span class="cat-tema">Pasta fresca e gastronomia</span> Le cose buone sanno di casa.</h3>
-            <p>La pasta fresca, i piatti della tradizione, il piacere di scegliere qualcosa di buono da portare a casa. La nostra gastronomia accompagna i momenti di ogni giorno, dai pranzi più semplici alle occasioni da condividere con le persone che amate.</p>
-            <p>Perché non serve sempre una grande occasione per apparecchiare la tavola con qualcosa di speciale.</p>
-          </div>
-          <div class="gallery">
-            <figure class="g-wide"><button type="button" class="g-btn"><img src="assets/foto/piatti-dallalto.jpg" alt="Teglie di gastronomia da asporto viste dall'alto: insalata di mare, insalata russa, peperonata, sformati, cavolfiore e budini" width="1400" height="908" loading="lazy"></button><figcaption>Il banco dei piatti del giorno</figcaption></figure>
-            <figure><button type="button" class="g-btn"><img src="assets/foto/bancone.jpg" alt="Il bancone della gastronomia con formaggi, salumi, grissini e piatti pronti sotto le lampade" width="1400" height="1050" loading="lazy"></button><figcaption>Il bancone</figcaption></figure>
-          </div>
-        </div>
-
-        <div class="cat reveal">
-          <div class="cat-testo">
-            <h3><span class="cat-tema">I formaggi</span> Ogni forma racconta una storia.</h3>
-            <p>Un formaggio non è mai soltanto un formaggio: è il racconto di un territorio, di gesti tramandati nel tempo e di profumi capaci di emozionare.</p>
-            <p>La nostra selezione nasce dalla curiosità e da una continua ricerca della qualità. Ci piace scoprire prodotti che abbiano qualcosa da raccontare, e condividere con voi il piacere di assaporarli.</p>
-          </div>
-          <div class="gallery">
-            <figure><button type="button" class="g-btn"><img src="assets/foto/formaggi-montagnard.jpg" alt="Forme di formaggio stagionato sul bancone, con le croste segnate dal tempo, l'affettatrice e le cassette del pane sullo sfondo" width="1104" height="1400" loading="lazy"></button><figcaption>Croste e stagionature</figcaption></figure>
-            <figure><button type="button" class="g-btn"><img src="assets/foto/fontina.jpg" alt="Una forma di Fontina con uno spicchio tagliato, accanto a uva, noci e rosmarino" width="1072" height="1400" loading="lazy"></button><figcaption>Fontina</figcaption></figure>
-            <figure><button type="button" class="g-btn"><img src="assets/foto/formaggi-fiori.jpg" alt="Formaggi stagionati e una forma ricoperta di petali di fiori secchi" width="1077" height="1400" loading="lazy"></button><figcaption>La forma ai fiori</figcaption></figure>
-          </div>
-        </div>
+        <a class="percorso-link" href="./chi-siamo/">
+          <span class="percorso-testo">
+            <span class="percorso-dove">Capitolo <b>I</b> · Chi siamo</span>
+            <span class="percorso-titolo">Il nostro racconto continua.</span>
+            <span class="percorso-frase">Vi abbiamo scritto una lettera, per raccontarvi come è nata La Cousinera.</span>
+            <span class="percorso-vai">Leggete la lettera <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></span>
+          </span>
+          <figure class="foto" data-anim="svela"><span class="cornice"><picture><source type="image/webp" srcset="./assets/foto/webp/alice-al-banco-640.webp 640w, ./assets/foto/webp/alice-al-banco-1100.webp 1100w" sizes="(max-width: 900px) 92vw, 32rem"><img src="./assets/foto/alice-al-banco.jpg" alt="Alice Dal Col sorride mentre lavora al banco della Cousinera" width="1120" height="1400" loading="lazy" decoding="async"></picture></span></figure>
+        </a>
       </div>
-    </section>
-
-    <!-- IL PICCOLO MONDO DI LA COUSINERA · racconti gastronomici
-         Per aggiungere un racconto: copia un <article class="racconto ...">, cambia numero, titolo, testo e immagini.
-         Le varianti di impaginazione sono racconto-sx (immagini a sinistra) e racconto-dx (immagini a destra). -->
-    <section id="racconti" class="section mondo" aria-labelledby="mondo-titolo">
-      <div class="wrap">
-        <header class="mondo-head reveal">
-          <div>
-            <h2 id="mondo-titolo"><span class="sopratitolo">Il piccolo mondo di La Cousinera</span> L'ingrediente segreto è la <em>meraviglia</em>.</h2>
-          </div>
-          <div class="mondo-intro">
-            <svg class="ramo" aria-hidden="true"><use href="#ramo"/></svg>
-            <p>Storie di ingredienti, piccoli esperimenti di gusto, profumi appena sfornati e incontri irresistibili. Perché dietro ogni cosa buona c'è sempre qualcosa di bello da raccontare.</p>
-          </div>
-        </header>
-
-        <!-- 01 · LA MAGIA DEL FARE -->
-        <article class="racconto racconto-croissant" aria-labelledby="r1-titolo">
-          <div class="racconto-testo reveal">
-            <p class="racconto-num"><span>01</span> La magia del fare</p>
-            <h3 id="r1-titolo">Le favole più belle profumano di burro.</h3>
-            <p>Tutto comincia da una sfoglia, un mattarello e il profumo inconfondibile del burro. Poi vengono le pieghe, la pazienza, l'attesa e quella piccola magia che si compie davanti al forno.</p>
-            <p>Strato dopo strato, i nostri croissant prendono vita, trasformando il lavoro e la precisione in un momento di pura felicità. È anche questa la bellezza della cucina: scoprire quanta meraviglia possa nascondersi nelle cose apparentemente più semplici.</p>
-            <p class="racconto-chiusa">Un duro lavoro, ma che soddisfazione!</p>
-            <aside class="fisica" aria-labelledby="fisica-titolo">
-                <h4 id="fisica-titolo">La fisica della bontà <span class="fisica-tema">Una curiosità di Alice</span></h4>
-                <p>Alice ama scoprire il perché delle piccole magie della cucina, e la sfoglia ne ha una bellissima.</p>
-                <p>Piega dopo piega, tra un velo di impasto e l'altro si formano strati sottilissimi di burro. In forno l'acqua contenuta nell'impasto e nel burro diventa vapore e solleva gli strati, mentre il burro, sciogliendosi, li tiene separati e li rende dorati e croccanti.</p>
-                <p>È così che un impasto piatto diventa leggero, alveolato, pieno di aria e di profumo.</p>
-              </aside>
-          </div>
-          <div class="croissant-storia">
-            <figure class="cs-passo reveal">
-              <button type="button" class="g-btn" data-full="assets/foto/croissant-1-sfoglia.jpg">
-                <picture>
-                  <source type="image/webp" srcset="assets/foto/webp/croissant-1-sfoglia-560.webp 560w, assets/foto/webp/croissant-1-sfoglia-1100.webp 1100w" sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 230px">
-                  <img src="assets/foto/croissant-1-sfoglia.jpg" alt="Immagine illustrativa: un mattarello di legno sulla pasta sfoglia appena stesa, su un piano d'acciaio infarinato" width="1200" height="1175" loading="lazy" decoding="async">
-                </picture>
-              </button>
-              <figcaption><b>I</b> La sfoglia</figcaption>
-            </figure>
-            <figure class="cs-passo reveal">
-              <button type="button" class="g-btn" data-full="assets/foto/croissant-2-forma.jpg">
-                <picture>
-                  <source type="image/webp" srcset="assets/foto/webp/croissant-2-forma-560.webp 560w, assets/foto/webp/croissant-2-forma-1100.webp 1100w" sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 230px">
-                  <img src="assets/foto/croissant-2-forma.jpg" alt="Immagine illustrativa: un croissant crudo appena arrotolato, con gli strati della sfoglia ben visibili" width="1200" height="1200" loading="lazy" decoding="async">
-                </picture>
-              </button>
-              <figcaption><b>II</b> La forma</figcaption>
-            </figure>
-            <figure class="cs-passo reveal">
-              <button type="button" class="g-btn" data-full="assets/foto/croissant-3-girelle.jpg">
-                <picture>
-                  <source type="image/webp" srcset="assets/foto/webp/croissant-3-girelle-560.webp 560w, assets/foto/webp/croissant-3-girelle-1100.webp 1100w" sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 230px">
-                  <img src="assets/foto/croissant-3-girelle.jpg" alt="Immagine illustrativa: girelle di sfoglia crude dentro anelli d'acciaio, pronte per il forno" width="1200" height="1200" loading="lazy" decoding="async">
-                </picture>
-              </button>
-              <figcaption><b>III</b> L'attesa</figcaption>
-            </figure>
-            <figure class="cs-finale reveal">
-              <button type="button" class="g-btn" data-full="assets/foto/vetrina-piatti.jpg">
-                <picture>
-                  <source type="image/webp" srcset="assets/foto/webp/croissant-vetrina-480.webp 480w, assets/foto/webp/croissant-vetrina-760.webp 760w" sizes="(max-width: 960px) 92vw, 700px">
-                  <img src="assets/foto/croissant-vetrina.jpg" alt="Croissant dorati sopra la vetrina della Cousinera, accanto ad altri dolci sotto le campane di vetro" width="760" height="475" loading="lazy" decoding="async">
-                </picture>
-              </button>
-              <figcaption><b>IV</b> Dal forno alla vetrina</figcaption>
-            </figure>
-            <p class="cs-nota">Le immagini della lavorazione sono illustrative; l'ultima è la vetrina della Cousinera.</p>
-          </div>
-        </article>
-
-        <!-- 02 · PICCOLI TESORI GASTRONOMICI -->
-        <article class="racconto racconto-burri racconto-sx" aria-labelledby="r2-titolo">
-          <figure class="tavola reveal" aria-labelledby="tavola-didascalia">
-            <svg viewBox="0 0 420 420" role="img" aria-labelledby="tavola-titolo">
-              <title id="tavola-titolo">Illustrazione: un rametto di salvia e una fetta di limone</title>
-              <g class="salvia" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
-                <path d="M118 360 C130 300 150 230 186 150 C200 120 214 96 232 74"/>
-                <path d="M150 268 C120 250 96 224 88 190 C120 196 146 222 150 268Z" class="foglia"/>
-                <path d="M160 238 C188 226 212 200 222 168 C192 172 166 198 160 238Z" class="foglia"/>
-                <path d="M176 188 C150 170 134 144 132 114 C160 124 178 152 176 188Z" class="foglia"/>
-                <path d="M196 140 C220 128 238 104 244 78 C218 84 200 108 196 140Z" class="foglia"/>
-                <path d="M210 108 C196 92 190 72 194 52 C210 64 216 86 210 108Z" class="foglia"/>
-                <path d="M118 360 C126 330 132 306 140 284" opacity=".5"/>
-              </g>
-              <g class="limone" fill="none" stroke="currentColor" stroke-width="1.4">
-                <circle cx="300" cy="292" r="74"/>
-                <circle cx="300" cy="292" r="62" opacity=".6"/>
-                <g opacity=".75">
-                  <path d="M300 292 L300 234"/><path d="M300 292 L341 251"/><path d="M300 292 L358 292"/><path d="M300 292 L341 333"/>
-                  <path d="M300 292 L300 350"/><path d="M300 292 L259 333"/><path d="M300 292 L242 292"/><path d="M300 292 L259 251"/>
-                </g>
-                <circle cx="300" cy="292" r="5" fill="currentColor"/>
-              </g>
-            </svg>
-            <figcaption id="tavola-didascalia">Salvia e limone</figcaption>
-          </figure>
-          <div class="racconto-testo reveal">
-            <p class="racconto-num"><span>02</span> Piccoli tesori gastronomici</p>
-            <h3 id="r2-titolo">Il gusto di lasciarsi sorprendere.</h3>
-            <p>A volte basta un ingrediente speciale per trasformare un piatto. La delicatezza del burro alla salvia, la freschezza di quello al limone, la scoperta di profumi e accostamenti inaspettati.</p>
-            <p>La nostra curiosità ci accompagna nella ricerca di piccole eccellenze gastronomiche, come il <strong>Burro 1889 delle Fattorie Fiandino</strong>, da portare nelle vostre cucine e da assaporare in modi sempre nuovi.</p>
-            <dl class="degustazione">
-              <div><dt>Burro alla salvia</dt><dd>Con ravioli, agnolotti e pasta fresca.</dd></div>
-              <div><dt>Burro al limone</dt><dd>Da scoprire con risotti, pesce e primi piatti delicati.</dd></div>
-            </dl>
-            <p class="racconto-chiusa">Perché la qualità è anche il piacere della scoperta.</p>
-          </div>
-        </article>
-
-        <!-- 03 · INCONTRI DI GUSTO -->
-        <article class="racconto racconto-incontri racconto-dx" aria-labelledby="r3-titolo">
-          <div class="racconto-testo reveal">
-            <p class="racconto-num"><span>03</span> Incontri di gusto</p>
-            <h3 id="r3-titolo">Certe bontà sono fatte per incontrarsi.</h3>
-            <p>Il profumo della nostra torta di nocciole, la morbidezza dello zabaione <strong>Zabà di Alberto</strong> di Marchetti Lab e il piacere di assaporarli insieme.</p>
-            <p>Un incontro di consistenze e sapori, una piccola coccola da concedersi o da condividere con chi si ama. Ci piace immaginare nuovi abbinamenti, suggerirvi piccoli piaceri gastronomici e farvi scoprire quanto possano essere sorprendenti le cose buone, quando si incontrano.</p>
-          </div>
-          <figure class="incontri-foto reveal">
-            <button type="button" class="g-btn" data-full="assets/foto/zaba-torta.jpg">
-              <picture>
-                <source type="image/webp" srcset="assets/foto/webp/zaba-torta-640.webp 640w, assets/foto/webp/zaba-torta-1100.webp 1100w" sizes="(max-width: 960px) 92vw, 50vw">
-                <img src="assets/foto/zaba-torta.jpg" alt="La torta di nocciole della Cousinera incartata con un fiocco bordeaux, accanto alle scatole de Lo Zabaione Zabà di Alberto" width="1242" height="1400" loading="lazy" decoding="async">
-              </picture>
-            </button>
-            <figcaption>Torta di nocciole e Zabà di Alberto</figcaption>
-          </figure>
-        </article>
-
-        <p class="mondo-nota reveal">Le specialità cambiano con le stagioni e con le scoperte di Alice: chiedici al banco cosa c'è di buono oggi.</p>
-      </div>
-    </section>
-
-    <!-- LA FRASE SULLA PARETE -->
-    <section class="frase" aria-label="La frase scritta sulla parete del negozio">
-      <div class="wrap reveal">
-        <svg class="ramo" aria-hidden="true"><use href="#ramo"/></svg>
-        <blockquote>
-          <p>«Ti amo e ti adoro come la salsa al&nbsp;pomodoro.»</p>
-          <footer>Scritto sulla parete della Cousinera</footer>
-        </blockquote>
-      </div>
-    </section>
-
-    <!-- I SAPORI DEL TERRITORIO -->
-    <section id="territorio" class="section territorio">
-      <div class="wrap territorio-grid">
-        <div class="reveal">
-          <h2>Una terra da amare, un territorio da&nbsp;assaporare.</h2>
-          <p>Nel cuore di Antignano, tra le colline piemontesi, La Cousinera custodisce un legame speciale con i sapori del territorio.</p>
-          <p>Amiamo le eccellenze locali, le tradizioni gastronomiche e quegli ingredienti che raccontano la ricchezza della nostra terra, come la nocciola del Piemonte.</p>
-          <p>Un patrimonio di profumi, consistenze e sapori da riscoprire, valorizzare e condividere.</p>
-        </div>
-        <figure class="mappa-colline reveal">
-          <svg viewBox="0 0 400 400" role="img" aria-labelledby="mappa-titolo">
-            <title id="mappa-titolo">Antignano al centro, tra le colline del Monferrato, delle Langhe e del Roero</title>
-            <g fill="none" stroke="currentColor">
-              <circle cx="200" cy="200" r="168" stroke-width="1" opacity=".35"/>
-              <circle cx="200" cy="200" r="118" stroke-width="1.2" stroke-dasharray="1 7" stroke-linecap="round" opacity=".8"/>
-              <circle cx="200" cy="200" r="62" stroke-width="1" opacity=".35"/>
-              <path d="M200 26 V44 M200 356 V374 M26 200 H44 M356 200 H374" stroke-width="1" opacity=".5"/>
-              <path d="M64 236 C100 214 132 230 164 214 C196 198 226 222 262 206 C292 192 318 200 338 210" stroke-width="1.1" opacity=".45"/>
-              <path d="M78 262 C116 242 150 256 190 240 C230 224 270 246 326 232" stroke-width="1.1" opacity=".32"/>
-            </g>
-            <circle cx="200" cy="200" r="5.5" class="punto"/>
-            <circle cx="200" cy="200" r="12" fill="none" class="punto-alone"/>
-            <text x="200" y="183" text-anchor="middle" class="m-paese">Antignano</text>
-            <text x="200" y="98" text-anchor="middle" class="m-zona">Monferrato</text>
-            <text x="200" y="16" text-anchor="middle" class="m-nord">N</text>
-            <text x="318" y="160" text-anchor="middle" class="m-zona">Langhe</text>
-            <text x="270" y="318" text-anchor="middle" class="m-zona m-piccola">Langhe</text>
-            <text x="86" y="160" text-anchor="middle" class="m-zona">Roero</text>
-          </svg>
-          <figcaption>Tra le colline del Monferrato, delle Langhe e del Roero</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- OCCASIONI SPECIALI · componente stagionale
-         Per accenderlo o spegnerlo basta cambiare data-dal / data-al (mese-giorno),
-         oppure scrivere data-attivo="no" per nasconderlo del tutto.
-         Fuori dal periodo la sezione e la voce "Natale" del menu spariscono da sole. -->
-    <section id="occasioni" class="section occasioni" data-stagionale data-dal="11-01" data-al="01-06" data-attivo="si">
-      <div class="wrap occasioni-grid">
-        <div class="occasioni-testo reveal">
-          <svg class="ramo" aria-hidden="true"><use href="#ramo"/></svg>
-          <p class="motto">«Natale non è solo un giorno qui da noi, ma uno stato d'animo.»</p>
-          <h2>La gioia delle cose buone, da regalare.</h2>
-          <p>Ci sono regali che non hanno bisogno di tante parole: una confezione scelta con cura, una specialità da scoprire, qualcosa di buono da condividere con chi amiamo.</p>
-          <p>Per Natale prepariamo su prenotazione cesti, pacchi e scatole di prodotti tipici e specialità gastronomiche, perché anche un regalo possa raccontare una storia fatta di gusto e attenzione. Tra le idee da regalare c'è anche il nostro abbinamento del cuore: la torta di nocciole con lo zabaione Zabà di Alberto.</p>
-          <p class="nota">Cesti, pacchi e scatole regalo su prenotazione</p>
-          <a class="btn btn-natale" href="#contatti">Informazioni e prenotazioni</a>
-        </div>
-        <div class="occasioni-foto reveal">
-          <figure class="of-1"><button type="button" class="g-btn"><img src="assets/foto/scaffale-natale.jpg" alt="Scaffale natalizio con confezioni regalo, scatole di zabaione e vasi di frutta sciroppata" width="1120" height="1400" loading="lazy"></button><figcaption>Idee regalo per le feste</figcaption></figure>
-          <figure class="of-2"><button type="button" class="g-btn"><img src="assets/foto/panettoni.jpg" alt="Panettoni incartati con granella di zucchero e di nocciole" width="1047" height="1400" loading="lazy"></button><figcaption>Panettoni</figcaption></figure>
-          <figure class="of-3"><button type="button" class="g-btn"><img src="assets/foto/interno-renna.jpg" alt="Angolo del negozio addobbato per le feste, con una renna decorativa, carta da parati a foglie e la credenza con conserve, oli e farine" width="1061" height="1400" loading="lazy"></button><figcaption>La bottega in festa</figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- PARLANO DI NOI · l'articolo resta solo qui -->
-    <section id="stampa" class="section stampa">
-      <div class="wrap stampa-grid">
-        <div class="stampa-testo reveal">
-          <h2>Parlano di noi</h2>
-          <p class="occhiello">Nelle piccole realtà il commercio è presidio sociale, accoglienza e segnale di vitalità</p>
-          <h3 class="ritaglio-titolo">Dispensario gastronomico ad Antignano</h3>
-          <p class="ritaglio-sottotitolo">«La Cousinera» nasce dall'idea di Alice Dal Col e Davide Cannella</p>
-          <p class="ritaglio-firma">di Renato Dutto</p>
-          <p>In occasione dell'inaugurazione, un articolo ha raccontato la nascita della Cousinera e il valore di una nuova attività per una piccola comunità: la gastronomia come luogo d'incontro, la tradizione, le produzioni locali e l'accoglienza.</p>
-        </div>
-        <figure class="ritaglio reveal">
-          <button type="button" class="g-btn" data-full="assets/foto/articolo-renato-dutto.jpg" aria-label="Leggi l'articolo a schermo intero">
-            <img src="assets/foto/articolo-renato-dutto-anteprima.jpg" alt="Articolo di Renato Dutto: «Dispensario gastronomico ad Antignano. La Cousinera nasce dall'idea di Alice Dal Col e Davide Cannella», con la locandina dell'inaugurazione e una veduta aerea di Antignano" width="900" height="600" loading="lazy">
-            <span class="leggi">Leggi l'articolo</span>
-          </button>
-          <figcaption>«Dispensario gastronomico ad Antignano», di Renato Dutto</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <!-- DAL NOSTRO BANCONE · piccole storie di gusto
-         Sono brevi racconti, non articoli datati. Per aggiungerne uno: copia un <article class="post">
-         e cambia foto, titolo e testo. -->
-    <section id="novita" class="section novita">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <h2>Dal nostro bancone</h2>
-          <p class="sottotitolo-sezione">Piccole storie di gusto, dietro le quinte della bontà.</p>
-          <p class="section-lead">Prima di arrivare sulla vostra tavola, ogni preparazione attraversa un piccolo viaggio: ingredienti da scegliere, impasti da lavorare, tempi da rispettare e quella meravigliosa attesa che precede il primo assaggio. È dietro le quinte che si nasconde gran parte della bellezza del nostro lavoro.</p>
-        </div>
-        <div class="posts">
-          <article class="post reveal">
-            <button type="button" class="g-btn"><img src="assets/foto/pane-grissini.jpg" alt="Cassette di legno con baguette, grissini e panini" width="1061" height="1400" loading="lazy"></button>
-            <h3>Il profumo delle cose appena sfornate</h3>
-            <p>Pane, grissini e quella crosta che scricchiola appena la tocchi: c'è un momento della giornata in cui la bottega profuma di forno.</p>
-          </article>
-          <article class="post reveal">
-            <button type="button" class="g-btn"><img src="assets/foto/crostate.jpg" alt="Crostate alla confettura con la grata di pasta frolla" width="1071" height="1400" loading="lazy"></button>
-            <h3>La qualità si riconosce nei dettagli</h3>
-            <p>Una grata di frolla tagliata a mano, la confettura che si intravede tra le strisce, il bordo appena dorato.</p>
-          </article>
-          <article class="post reveal">
-            <button type="button" class="g-btn"><img src="assets/foto/banco-uova.jpg" alt="Il banco con grissini, cestini di biscotti e il cartello delle uova fresche" width="1057" height="1400" loading="lazy"></button>
-            <h3>Piccole meraviglie del banco</h3>
-            <p>Uova fresche, biscotti, grissini: le cose semplici, quando sono buone, non hanno bisogno di altro.</p>
-          </article>
-          <article class="post reveal">
-            <button type="button" class="g-btn"><img src="assets/foto/torta-auguri.jpg" alt="Torta a forma di numero con panna, rose, fragole, lamponi e macarons, su un vassoio con la scritta Tanti Auguri" width="1067" height="1400" loading="lazy"></button>
-            <h3>Quando il cibo diventa una festa</h3>
-            <p>Panna, fragole, rose e macarons: per gli auguri il banco si veste a festa.</p>
-          </article>
-        </div>
-        <p class="social reveal">
-          <span>Le novità della gastronomia le raccontiamo su Facebook.</span>
-          <a class="btn btn-ghost" href="https://www.facebook.com/people/La-Cousinera/61589142561315/" target="_blank" rel="noopener">Seguici su Facebook</a>
-        </p>
-      </div>
-    </section>
-
-    <!-- VIENI A TROVARCI -->
-    <section id="contatti" class="section contatti">
-      <div class="wrap contatti-grid">
-        <div class="reveal">
-          <h2>Lasciati guidare dal profumo.</h2>
-          <p class="contatti-lead">Nel cuore di Antignano c'è un piccolo mondo di sapori, profumi e cose buone da scoprire. Passa a trovarci, lasciati incuriosire dal nostro bancone e porta a casa qualcosa di speciale.</p>
-          <p class="firma firma-sinistra">Ti aspettiamo a La Cousinera.</p>
-          <ul class="contact-list">
-            <li><strong>Indirizzo</strong><span>Piazza IV Novembre, 1<br>Antignano (Asti)</span></li>
-            <li><strong>Telefono</strong><span><span class="placeholder-small">[DA COMPLETARE: numero di telefono]</span></span></li>
-            <li><strong>Email</strong><span><span class="placeholder-small">[DA COMPLETARE, se presente]</span></span></li>
-            <li><strong>Facebook</strong><span><a href="https://www.facebook.com/people/La-Cousinera/61589142561315/" target="_blank" rel="noopener">La Cousinera</a></span></li>
-          </ul>
-          <div class="orari" id="orari">
-            <h3>Orari</h3>
-            <p class="placeholder">[DA COMPLETARE: orari reali di apertura.]</p>
-            <table class="hours">
-              <tbody>
-                <tr><th scope="row">Lunedì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Martedì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Mercoledì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Giovedì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Venerdì</th><td>[orario]</td></tr>
-                <tr><th scope="row">Sabato</th><td>[orario]</td></tr>
-                <tr><th scope="row">Domenica</th><td>[orario]</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-        <div class="contatti-media reveal">
-          <figure class="contatti-foto"><button type="button" class="g-btn"><img src="assets/foto/vetrina-verticale.jpg" alt="La scritta La Cousinera sulla vetrina, con zucche e piantine di rosmarino davanti all'ingresso" width="645" height="1400" loading="lazy"></button><figcaption>La porta della bottega</figcaption></figure>
-          <div class="map">
-            <iframe
-              title="Mappa di Antignano (AT)"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=8.10%2C44.82%2C8.16%2C44.86&amp;layer=mapnik"
-              loading="lazy"></iframe>
-            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+IV+Novembre+1+Antignano+AT" target="_blank" rel="noopener">Apri l'indirizzo in Google Maps</a></p>
-          </div>
-        </div>
-      </div>
-    </section>
+    </nav>
 
   </main>
 
-  <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <div>
-        <p class="footer-logo">La Cousinera</p>
-        <p>Dispensario Gastronomico · Piazza IV Novembre 1, Antignano (AT)</p>
-        <p class="footer-motto">Antignano, il posto più bello del mondo.</p>
+  <footer class="piede">
+    <div class="wrap piede-in">
+      <div class="piede-marchio">
+        <p class="piede-logo">La Cousinera</p>
+        <p>Dispensario Gastronomico<br>Piazza IV Novembre 1, Antignano (AT)</p>
+        <p class="piede-motto">Antignano, il posto più bello del mondo.</p>
       </div>
-      <div class="footer-right">
-        <p><a href="https://www.facebook.com/people/La-Cousinera/61589142561315/" target="_blank" rel="noopener">Facebook</a></p>
-        <p>© <span id="year">2026</span> La Cousinera</p>
+      <nav class="piede-nav" aria-label="Pagine del sito">
+        <a href="./" aria-current="page">Home</a>
+<a href="./chi-siamo/">Chi siamo</a>
+<a href="./gastronomia/">La gastronomia</a>
+<a href="./meraviglie-di-gusto/">Meraviglie di gusto</a>
+<a href="./festivita/">Festività</a>
+<a href="./parlano-di-noi/">Parlano di noi</a>
+<a href="./vieni-a-trovarci/">Vieni a trovarci</a>
+      </nav>
+      <div class="piede-destra">
+        <p><a class="link" href="https://www.facebook.com/people/La-Cousinera/61589142561315/" target="_blank" rel="noopener">Seguici su Facebook</a></p>
+        <p>© <span class="anno">2026</span> La Cousinera</p>
         <p class="placeholder-small">[DA COMPLETARE: ragione sociale e P. IVA]</p>
       </div>
     </div>
@@ -528,51 +355,5 @@
     <form method="dialog"><button class="lb-close" aria-label="Chiudi">×</button></form>
     <p class="lb-caption"></p>
   </dialog>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Sezione stagionale: visibile solo tra data-dal e data-al (mese-giorno), anche a cavallo d'anno
-    (function () {
-      const sez = document.querySelector('section[data-stagionale]');
-      if (!sez) return;
-      const n = s => { const [m, d] = s.split('-').map(Number); return m * 100 + d; };
-      const oggi = new Date(), v = (oggi.getMonth() + 1) * 100 + oggi.getDate();
-      const a = n(sez.dataset.dal), b = n(sez.dataset.al);
-      const nelPeriodo = a <= b ? (v >= a && v <= b) : (v >= a || v <= b);
-      if (sez.dataset.attivo === 'no' || !nelPeriodo) {
-        document.querySelectorAll('[data-stagionale]').forEach(el => el.hidden = true);
-      }
-    })();
-
-    // Comparsa delicata dei contenuti mentre si scorre la pagina
-    (function () {
-      const els = document.querySelectorAll('.reveal');
-      if (!('IntersectionObserver' in window)) { els.forEach(el => el.classList.add('visto')); return; }
-      const io = new IntersectionObserver(entries => {
-        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visto'); io.unobserve(e.target); } });
-      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-      els.forEach(el => io.observe(el));
-    })();
-
-    // Visualizzatore delle foto a schermo intero
-    const lb = document.querySelector('.lightbox');
-    const lbImg = document.createElement('img');
-    lb.querySelector('.lb-caption').before(lbImg);
-    const lbCap = lb.querySelector('.lb-caption');
-    document.querySelectorAll('.g-btn').forEach(btn => {
-      btn.addEventListener('click', () => {
-        const img = btn.querySelector('img');
-        const box = btn.closest('figure, article');
-        lbImg.src = btn.dataset.full || img.src;
-        lbImg.alt = img.alt;
-        const cap = box && box.querySelector('figcaption, h3');
-        lbCap.textContent = cap ? cap.textContent : '';
-        lb.classList.toggle('lb-doc', !!btn.dataset.full);
-        lb.showModal();
-      });
-    });
-    lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
-  </script>
 </body>
 </html>

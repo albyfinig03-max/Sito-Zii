@@ -1,0 +1,43 @@
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "Store",
+    "FoodEstablishment"
+  ],
+  "name": "La Cousinera",
+  "alternateName": "La Cousinera · Dispensario Gastronomico",
+  "description": "Il Dispensario Gastronomico di Alice Dal Col e Davide Cannella ad Antignano (AT): pasta fresca, gastronomia da asporto, formaggi selezionati, croissant al burro e prodotti tipici del territorio piemontese.",
+  "url": "https://albyfinig03-max.github.io/Sito-Zii/",
+  "image": [
+    "https://albyfinig03-max.github.io/Sito-Zii/assets/foto/vetrina-chiesa.jpg",
+    "https://albyfinig03-max.github.io/Sito-Zii/assets/foto/alice-al-banco.jpg",
+    "https://albyfinig03-max.github.io/Sito-Zii/assets/foto/piatti-dallalto.jpg"
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Piazza IV Novembre 1",
+    "addressLocality": "Antignano",
+    "addressRegion": "AT",
+    "addressCountry": "IT"
+  },
+  "foundingDate": "2026-07-12",
+  "founder": [
+    {
+      "@type": "Person",
+      "name": "Alice Dal Col"
+    },
+    {
+      "@type": "Person",
+      "name": "Davide Cannella"
+    }
+  ],
+  "servesCuisine": [
+    "Piemontese",
+    "Pasta fresca",
+    "Gastronomia da asporto"
+  ],
+  "areaServed": "Antignano e provincia di Asti",
+  "sameAs": [
+    "https://www.facebook.com/people/La-Cousinera/61589142561315/"
+  ]
+}

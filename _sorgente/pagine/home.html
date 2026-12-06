@@ -1,0 +1,99 @@
+
+    <!-- COPERTINA -->
+    <section class="copertina" aria-labelledby="titolo-pagina">
+      <div class="wrap">
+        <div class="copertina-libro">
+          <div class="copertina-testo">
+            <h1 id="titolo-pagina" class="entra" style="--ritardo:.15s">La felicità ha il <em>profumo</em> delle cose buone.</h1>
+            <svg class="copertina-ramo" viewBox="0 0 160 64" aria-hidden="true"><use href="#ramo"/></svg>
+            <p class="lead entra" style="--ritardo:.45s">Benvenuti nel nostro piccolo mondo. Siamo Alice e Davide, e nel cuore di Antignano abbiamo aperto una bottega dove custodire i profumi di casa: la pasta fresca, i piatti della tradizione, i formaggi scelti con cura e qualche meraviglia appena sfornata.</p>
+            <div class="azioni entra" style="--ritardo:.65s">
+              <a class="btn btn-pieno" href="@gastronomia">Entrate in bottega <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a>
+              <a class="btn btn-linea" href="@vieni-a-trovarci">Dove siamo</a>
+            </div>
+          </div>
+          <foto nome="vetrina-chiesa" class="copertina-foto" anim="nessuna" eager sizes="(max-width: 900px) 92vw, 40vw" alt="La vetrina della Cousinera ad Antignano, con la scritta in corsivo, una ghirlanda di fiori secchi, le zucche e la chiesa del paese riflessa nel vetro"></foto>
+          <p class="copertina-editore entra" style="--ritardo:.9s"><span>Dispensario Gastronomico</span><span>Piazza IV Novembre 1 · Antignano (Asti)</span><span>dal 12 luglio 2026</span></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Avviso stagionale: compare solo quando la festa è attiva in assets/js/stagioni.js -->
+    <div class="avviso-festa" data-festa="natale">
+      <div class="wrap">
+        <a href="@festivita">
+          <svg class="ornamento" viewBox="0 0 170 70" aria-hidden="true"><use href="#abete"/></svg>
+          <p>Natale si avvicina: <i>cesti, pacchi e scatole regalo su prenotazione.</i></p>
+          <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- SOMMARIO: l'indice del libro, con le foto che affiorano al passaggio del mouse -->
+    <section class="sommario" aria-labelledby="sommario-titolo">
+      <div class="wrap sommario-in">
+        <div>
+          <div class="sommario-testa" data-anim="sfuma">
+            <h2 id="sommario-titolo">Ci sono sapori che non si <em>dimenticano</em>.</h2>
+            <p>Abbiamo immaginato queste pagine come un ricettario da sfogliare con calma. Ogni capitolo racconta un pezzetto di noi: da dove siamo partiti, cosa trovate al bancone, le piccole meraviglie che ci piace scoprire.</p>
+          </div>
+          <ol class="sommario-lista" data-anim="sfuma" style="--ritardo:.15s">
+            <li><a href="@chi-siamo"><span class="sommario-num">I</span><span class="sommario-titolo">Chi siamo</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Una lettera per raccontarvi come è nato il nostro sogno.</span></a></li>
+            <li><a href="@gastronomia"><span class="sommario-num">II</span><span class="sommario-titolo">La gastronomia</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Pasta fresca, piatti pronti, formaggi e dolci: una passeggiata davanti al bancone.</span></a></li>
+            <li><a href="@meraviglie-di-gusto"><span class="sommario-num">III</span><span class="sommario-titolo">Meraviglie di gusto</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Il nostro diario: la sfoglia dei croissant, i burri aromatici, gli abbinamenti del cuore.</span></a></li>
+            <li><a href="@festivita"><span class="sommario-num">IV</span><span class="sommario-titolo">Festività</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Ogni festa ha il suo sapore, e noi amiamo prepararla con voi.</span></a></li>
+            <li><a href="@parlano-di-noi"><span class="sommario-num">V</span><span class="sommario-titolo">Parlano di noi</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">L'articolo di Renato Dutto sulla nostra inaugurazione.</span></a></li>
+            <li><a href="@vieni-a-trovarci"><span class="sommario-num">VI</span><span class="sommario-titolo">Vieni a trovarci</span><svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg><span class="sommario-frase">Piazza IV Novembre 1, Antignano: vi aspettiamo in bottega.</span></a></li>
+          </ol>
+        </div>
+        <div class="sommario-finestra" aria-hidden="true">
+          <foto nome="vetrina-piatti" anim="nessuna" sizes="30vw" alt=""></foto>
+          <foto nome="alice-al-banco" anim="nessuna" sizes="30vw" alt=""></foto>
+          <foto nome="piatti-dallalto" anim="nessuna" sizes="30vw" alt=""></foto>
+          <foto nome="croissant-2-forma" anim="nessuna" sizes="30vw" alt=""></foto>
+          <foto nome="scaffale-natale" anim="nessuna" sizes="30vw" alt=""></foto>
+          <foto nome="articolo-renato-dutto-anteprima" anim="nessuna" sizes="30vw" alt=""></foto>
+          <foto nome="vetrina-verticale" anim="nessuna" sizes="30vw" alt=""></foto>
+        </div>
+      </div>
+    </section>
+
+    <!-- FASCIA: il bancone -->
+    <section class="fascia" aria-labelledby="fascia-titolo">
+      <div class="fascia-largo">
+        <foto nome="bancone" parallax anim="lato" sizes="100vw" alt="Il bancone della gastronomia con formaggi, salumi, grissini e piatti pronti sotto le lampade"></foto>
+        <div class="fascia-testo" data-anim="sfuma" style="--ritardo:.4s">
+          <h2 id="fascia-titolo">Le cose buone sanno di <em>casa</em>.</h2>
+          <p>Non serve sempre una grande occasione per apparecchiare la tavola con qualcosa di speciale. Al nostro bancone trovate ogni giorno qualcosa di buono da portare a casa.</p>
+          <a class="vai" href="@gastronomia"><span>Scoprite la nostra gastronomia</span> <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- UN PICCOLO RACCONTO: verso il diario -->
+    <section class="sezione">
+      <div class="wrap racconto-home">
+        <foto nome="croissant-1-sfoglia" class="passe" anim="cornice" sizes="(max-width: 900px) 92vw, 34rem" alt="Un mattarello di legno sulla pasta sfoglia appena stesa, su un piano d'acciaio infarinato" didascalia="La sfoglia dei nostri croissant"></foto>
+        <div class="racconto-home-testo" data-anim="sfuma" style="--ritardo:.2s">
+          <svg class="spiga ondeggia" viewBox="0 0 60 150" aria-hidden="true"><use href="#spiga"/></svg>
+          <h2>Il tempo delle cose fatte <em>bene</em>.</h2>
+          <p>Una sfoglia stesa con il mattarello, le pieghe, la pazienza, l'attesa davanti al forno. Ci piace raccontarvi cosa succede prima che una cosa buona arrivi in vetrina, perché è lì che si nasconde gran parte della meraviglia.</p>
+          <a class="vai" href="@meraviglie-di-gusto"><span>Sfogliate il nostro diario</span> <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PERCORSO -->
+    <nav class="percorso" aria-label="Prossimo capitolo">
+      <div class="wrap">
+        <a class="percorso-link" href="@chi-siamo">
+          <span class="percorso-testo">
+            <span class="percorso-dove">Capitolo <b>I</b> · Chi siamo</span>
+            <span class="percorso-titolo">Il nostro racconto continua.</span>
+            <span class="percorso-frase">Vi abbiamo scritto una lettera, per raccontarvi come è nata La Cousinera.</span>
+            <span class="percorso-vai">Leggete la lettera <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></span>
+          </span>
+          <foto nome="alice-al-banco" sizes="(max-width: 900px) 92vw, 32rem" alt="Alice Dal Col sorride mentre lavora al banco della Cousinera"></foto>
+        </a>
+      </div>
+    </nav>

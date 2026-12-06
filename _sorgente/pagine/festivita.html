@@ -1,0 +1,82 @@
+
+    <header class="capitolo feste-capitolo">
+      <div class="wrap capitolo-in">
+        <div data-anim="sfuma">
+          <h1 id="titolo-pagina">Ogni festa ha il suo <em>sapore</em>.</h1>
+          <p class="lead">Ci sono giorni che profumano di ricordi. Le tavole apparecchiate con un'attenzione in più, il piacere di ritrovarsi, l'attesa di scartare un regalo e la gioia di condividere qualcosa di buono.</p>
+          <p class="lead">Amiamo accompagnarvi in questi momenti, portando un pezzetto del nostro mondo nelle vostre feste.</p>
+        </div>
+        <svg class="capitolo-disegno disegna" viewBox="0 0 160 64" aria-hidden="true" style="--ritardo:.4s"><use href="#ramo"/></svg>
+      </div>
+      <div class="wrap"><p class="capitolo-segno">Capitolo <b>IV</b> · Festività</p></div>
+    </header>
+
+    <!-- =================================================================
+         LE FESTE. Ogni blocco compare solo quando la sua festa è attiva
+         in assets/js/stagioni.js (attiva: true e data di oggi nel periodo).
+         Per una nuova festa copia questo modello, togli il commento e cambia
+         data-festa, testi, foto e ornamento (es. #ramo, #spiga, #salvia):
+
+    <section class="festa" data-festa="pasqua" aria-labelledby="pasqua-titolo">
+      <div class="luci" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wrap festa-in">
+        <div data-anim="sfuma">
+          <svg class="ornamento disegna" viewBox="0 0 60 150" aria-hidden="true"><use href="#spiga"/></svg>
+          <h2 id="pasqua-titolo">Titolo della festa.</h2>
+          <p>Testo della proposta, solo se confermata.</p>
+          <p class="festa-nota">Su prenotazione</p>
+        </div>
+        <div class="festa-foto">
+          <foto nome="nome-della-foto" zoom alt="Descrizione" didascalia="Didascalia"></foto>
+        </div>
+      </div>
+    </section>
+         ================================================================= -->
+
+    <!-- NATALE -->
+    <section class="festa" data-festa="natale" aria-labelledby="natale-titolo">
+      <div class="luci" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="wrap festa-in">
+        <div data-anim="sfuma">
+          <svg class="ornamento disegna" viewBox="0 0 170 70" aria-hidden="true"><use href="#abete"/></svg>
+          <p class="festa-motto">«Natale non è solo un giorno qui da noi, ma uno stato d'animo.»</p>
+          <h2 id="natale-titolo">La gioia delle cose buone, da <em>regalare</em>.</h2>
+          <p>Ci sono regali che non hanno bisogno di tante parole: una confezione scelta con cura, una specialità da scoprire, qualcosa di buono da condividere con chi amiamo.</p>
+          <p>Per Natale prepariamo su prenotazione cesti, pacchi e scatole di prodotti tipici e specialità gastronomiche, perché anche un regalo possa raccontare una storia fatta di gusto e attenzione. Tra le idee da regalare c'è anche il nostro abbinamento del cuore: la torta di nocciole con lo zabaione Zabà di Alberto.</p>
+          <p class="festa-nota">Cesti, pacchi e scatole regalo su prenotazione</p>
+          <div class="azioni">
+            <a class="btn btn-pieno" href="@vieni-a-trovarci">Informazioni e prenotazioni <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a>
+          </div>
+        </div>
+        <div class="festa-foto">
+          <foto nome="scaffale-natale" zoom sizes="(max-width: 900px) 46vw, 22rem" alt="Scaffale natalizio con confezioni regalo, scatole di zabaione e vasi di frutta sciroppata" didascalia="Idee regalo per le feste"></foto>
+          <foto nome="panettoni" zoom style="--ritardo:.2s" sizes="(max-width: 900px) 46vw, 18rem" alt="Panettoni incartati con granella di zucchero e di nocciole" didascalia="Panettoni"></foto>
+          <foto nome="interno-renna" zoom anim="lato" style="--ritardo:.35s" sizes="(max-width: 900px) 46vw, 18rem" alt="Angolo del negozio addobbato per le feste, con una renna decorativa, carta da parati a foglie e la credenza con conserve, oli e farine" didascalia="La bottega in festa"></foto>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quando nessuna festa è attiva compare questo messaggio -->
+    <section class="feste-attesa" data-festa-nessuna>
+      <div class="wrap stretta" data-anim="sfuma">
+        <svg class="fregio disegna" viewBox="0 0 200 32" aria-hidden="true" style="margin-inline:auto"><use href="#fregio"/></svg>
+        <h2>La prossima festa è già nell'aria.</h2>
+        <p>In questo momento non abbiamo proposte speciali in corso. Quando arriveranno ve lo racconteremo qui e sulla nostra pagina Facebook.</p>
+        <a class="vai" href="https://www.facebook.com/people/La-Cousinera/61589142561315/" target="_blank" rel="noopener"><span>Seguiteci su Facebook</span> <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a>
+      </div>
+    </section>
+
+    <!-- PERCORSO -->
+    <nav class="percorso" aria-label="Prossimo capitolo">
+      <div class="wrap">
+        <a class="percorso-link" href="@parlano-di-noi">
+          <span class="percorso-testo">
+            <span class="percorso-dove">Capitolo <b>V</b> · Parlano di noi</span>
+            <span class="percorso-titolo">Anche altri hanno raccontato di noi.</span>
+            <span class="percorso-frase">L'articolo che Renato Dutto ha dedicato alla nascita della Cousinera.</span>
+            <span class="percorso-vai">Leggete l'articolo <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></span>
+          </span>
+          <foto nome="articolo-renato-dutto-anteprima" sizes="(max-width: 900px) 92vw, 32rem" alt="L'articolo di Renato Dutto sull'inaugurazione della Cousinera"></foto>
+        </a>
+      </div>
+    </nav>

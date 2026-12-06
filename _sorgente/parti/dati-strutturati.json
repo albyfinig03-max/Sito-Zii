@@ -18,7 +18,8 @@
     "streetAddress": "Piazza IV Novembre 1",
     "addressLocality": "Antignano",
     "addressRegion": "AT",
-    "addressCountry": "IT"
+    "addressCountry": "IT",
+    "postalCode": "14010"
   },
   "foundingDate": "2026-07-12",
   "founder": [
@@ -39,5 +40,37 @@
   "areaServed": "Antignano e provincia di Asti",
   "sameAs": [
     "https://www.facebook.com/people/La-Cousinera/61589142561315/"
+  ],
+  "email": "alicedalcol.84@gmail.com",
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Thursday"
+      ],
+      "opens": "06:30",
+      "closes": "13:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "06:30",
+      "closes": "19:30"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Sunday"
+      ],
+      "opens": "07:00",
+      "closes": "13:00"
+    }
   ]
 }

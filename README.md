@@ -95,7 +95,9 @@ Senza JavaScript i contenuti restano tutti visibili.
 ## Segnaposto ancora aperti
 
 I dati non ancora confermati sono marcati con **[DA COMPLETARE]** ed evidenziati in giallo sul sito:
-telefono, email, orari, ragione sociale e P. IVA.
+numero di telefono, ragione sociale e P. IVA.
+Orari, email e indirizzo (con CAP 14010) sono in `_sorgente/pagine/vieni-a-trovarci.html`;
+per Google vanno aggiornati anche in `_sorgente/parti/dati-strutturati.json`.
 Per trovarli tutti: `grep -rn "DA COMPLETARE\|\[orario\]" _sorgente`
 
 Regole del sito:

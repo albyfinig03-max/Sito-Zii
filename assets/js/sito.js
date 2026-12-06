@@ -58,7 +58,7 @@
 
   /* ---------- Comparse durante lo scorrimento ---------- */
   var daOsservare = document.querySelectorAll("[data-anim], .disegna, .passo, .fisica");
-  if (!("IntersectionObserver" in window) || fermo) {
+  if (!("IntersectionObserver" in window)) {
     daOsservare.forEach(function (el) { el.classList.add("visto"); });
   } else {
     var io = new IntersectionObserver(function (voci) {
@@ -72,7 +72,8 @@
   /* ---------- Parallasse e linea della sequenza ---------- */
   var parallasse = Array.prototype.slice.call(document.querySelectorAll("[data-parallax]"));
   var sequenze = Array.prototype.slice.call(document.querySelectorAll(".sequenza"));
-  if (!fermo && (parallasse.length || sequenze.length)) {
+  if (fermo) parallasse = [];   // con il movimento ridotto niente parallasse, ma la linea del croissant sì
+  if (parallasse.length || sequenze.length) {
     var inAttesa = false;
     function aggiorna() {
       inAttesa = false;

@@ -94,11 +94,12 @@ Senza JavaScript i contenuti restano tutti visibili.
 
 ## Segnaposto ancora aperti
 
-I dati non ancora confermati sono marcati con **[DA COMPLETARE]** ed evidenziati in giallo sul sito:
-numero di telefono, ragione sociale e P. IVA.
+Non ci sono più segnaposto aperti. Se in futuro manca un dato, si scrive **[DA COMPLETARE]**
+con la classe `placeholder` o `placeholder-small`: sul sito compare evidenziato in giallo.
+Il negozio non ha un numero di telefono: i contatti sono l'email e Facebook.
 Orari, email e indirizzo (con CAP 14010) sono in `_sorgente/pagine/vieni-a-trovarci.html`;
 per Google vanno aggiornati anche in `_sorgente/parti/dati-strutturati.json`.
-Per trovarli tutti: `grep -rn "DA COMPLETARE\|\[orario\]" _sorgente`
+Per trovarli: `grep -rn "DA COMPLETARE" _sorgente`
 
 Regole del sito:
 - il sito parla in prima persona, come se scrivessero Alice e Davide ("Ci piace raccontarvi", "Scegliamo con cura");

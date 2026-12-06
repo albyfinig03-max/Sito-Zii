@@ -53,7 +53,9 @@
       }
     });
     // se lo schermo si allarga, il menu completo torna nella testata
-    window.matchMedia("(min-width: 1081px)").addEventListener("change", function (m) { if (m.matches) nascondi(false); });
+    var largo = window.matchMedia("(min-width: 1081px)");
+    var cambia = function (m) { if (m.matches) nascondi(false); };
+    if (largo.addEventListener) largo.addEventListener("change", cambia); else if (largo.addListener) largo.addListener(cambia);
   }
 
   /* ---------- Comparse durante lo scorrimento ---------- */

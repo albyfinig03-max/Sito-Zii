@@ -15,6 +15,7 @@ Nelle pagine sorgente si possono usare tre scorciatoie:
                       -> figura con WebP responsive, JPG di riserva, dimensioni e lazy loading
 Serve Pillow (pip install pillow) per leggere le foto e creare i WebP.
 """
+import hashlib
 import html
 import json
 import re
@@ -68,6 +69,10 @@ def base_di(slug):
 
 def url_pagina(slug, base):
     return base if slug == "home" else f"{base}{slug}/"
+
+
+def versione(f):
+    return hashlib.sha1((RADICE / f).read_bytes()).hexdigest()[:8]
 
 
 def leggi(percorso):
@@ -168,6 +173,9 @@ def genera():
             "{{dati_strutturati}}": f'<script type="application/ld+json">\n{dati}</script>' if slug in ("home", "vieni-a-trovarci") else "",
         }
         pagina = testa + testata + corpo + piede
+        # versione dei file condivisi: quando cambiano, i telefoni scaricano subito quelli nuovi
+        for f in ("style.css", "assets/js/sito.js", "assets/js/stagioni.js"):
+            pagina = pagina.replace(f'@/{f}"', f'@/{f}?v={versione(f)}"')
         for k, v in sostituzioni.items():
             pagina = pagina.replace(k, v)
         pagina = espandi(pagina, base)

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://albyfinig03-max.github.io/Sito-Zii/sitemap.xml
+Sitemap: https://cousinera.it/sitemap.xml

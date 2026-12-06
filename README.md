@@ -4,7 +4,7 @@ Sito di La Cousinera, il Dispensario Gastronomico di Alice Dal Col e Davide Cann
 in Piazza IV Novembre 1 ad Antignano (AT).
 
 È un sito statico (HTML, CSS e un po' di JavaScript, senza framework), pubblicato gratis
-con GitHub Pages dal branch `main`: https://albyfinig03-max.github.io/Sito-Zii/
+con GitHub Pages dal branch `main`: https://cousinera.it
 
 ## Le pagine
 
@@ -108,19 +108,16 @@ Regole del sito:
 - non promettere disponibilità continue, perché la selezione cambia nel tempo;
 - l'articolo di Renato Dutto si cita solo nella pagina "Parlano di noi".
 
-## Quando arriverà il dominio
+## Il dominio
 
-Il sito oggi è su `https://albyfinig03-max.github.io/Sito-Zii/`. Con un dominio proprio (per esempio `lacousinera.it`):
+Il sito è su **https://cousinera.it** (anche `www.cousinera.it`, che rimanda lì).
 
-1. Su GitHub: **Settings → Pages → Custom domain**, scrivi il dominio e salva (GitHub crea il file `CNAME`).
-2. Dal fornitore del dominio, nei DNS:
-   - per il dominio senza www: quattro record **A** verso `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
-   - per `www`: un record **CNAME** verso `albyfinig03-max.github.io`.
-3. Quando GitHub conferma il dominio, spunta **Enforce HTTPS**.
-4. Aggiorna l'indirizzo del sito in tre posti e lancia `python3 genera.py`:
-   `URL_SITO` in `genera.py`, gli indirizzi in `_sorgente/parti/dati-strutturati.json` e la riga `Sitemap` in `robots.txt`.
-
-I collegamenti interni sono relativi: le pagine funzionano senza altre modifiche.
+- Il dominio è registrato su **OVH**; i DNS sono gestiti da **Cloudflare** (nameserver `paige` e `rob.ns.cloudflare.com`).
+- Su Cloudflare ci sono quattro record **A** verso GitHub Pages (`185.199.108.153`, `.109.153`, `.110.153`, `.111.153`)
+  e un **CNAME** `www` verso `albyfinig03-max.github.io`, tutti in modalità **DNS only** (nuvola grigia).
+- Le pagine sono servite da **GitHub Pages**; il file `CNAME` nella radice del repository contiene il dominio: non toglierlo.
+- L'indirizzo del sito usato per Google è `URL_SITO` in `genera.py`, più `_sorgente/parti/dati-strutturati.json` e `robots.txt`.
+- Il vecchio indirizzo `albyfinig03-max.github.io/Sito-Zii/` rimanda automaticamente a cousinera.it.
 
 ## Registro delle modifiche
 

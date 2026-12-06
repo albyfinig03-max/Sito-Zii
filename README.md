@@ -12,9 +12,11 @@ https://albyfinig03-max.github.io/Sito-Zii/
   1. apertura: "La felicità ha il profumo delle cose buone"
   2. Alice: "Le cose belle nascono dalla passione", con la sua foto al banco
   3. la filosofia: "La qualità non è un dettaglio. È una scelta quotidiana."
-  4. la cucina: pasta fresca e gastronomia, formaggi, croissant al burro e il riquadro "La fisica della bontà"
-  5. la frase sulla parete: «Ti amo e ti adoro come la salsa al pomodoro»
-  6. gli abbinamenti "Le cose buone si incontrano": la torta di nocciole con lo Zabà di Alberto e i burri Fiandino
+  4. la cucina: pasta fresca e gastronomia, formaggi
+  5. "Il piccolo mondo di La Cousinera · L'ingrediente segreto è la meraviglia", con tre racconti:
+     01 i croissant (dalla sfoglia alla vetrina, con "La fisica della bontà"),
+     02 il Burro 1889 delle Fattorie Fiandino, 03 la torta di nocciole con lo Zabà di Alberto
+  6. la frase sulla parete: «Ti amo e ti adoro come la salsa al pomodoro»
   7. il territorio, tra Monferrato, Langhe e Roero
   8. le occasioni speciali, cioè la sezione stagionale di Natale
   9. la rassegna stampa, con l'articolo di Renato Dutto
@@ -34,6 +36,18 @@ In `index.html` la sezione `<section id="occasioni" ...>` ha tre attributi:
 
 Fuori dal periodo spariscono da sole sia la sezione sia la voce "Natale" del menu.
 Per un'altra stagione, per esempio Pasqua, basta cambiare testi, foto e date nella stessa sezione.
+
+## Aggiungere un racconto al "piccolo mondo"
+
+Nella sezione `id="racconti"` copia un blocco `<article class="racconto ...">` e cambia numero, titolo, testo e immagini.
+Con `racconto-sx` le immagini vanno a sinistra, con `racconto-dx` a destra: alternale per mantenere il ritmo.
+
+## Immagini
+
+- Ogni foto ha una versione JPG in `assets/foto/` (al massimo 1400 px di lato) che fa da riserva.
+- Le foto della sezione dei racconti hanno anche le versioni WebP in `assets/foto/webp/`, in due misure.
+  Per crearle: `cwebp -q 82 -resize 1100 0 foto.jpg -o assets/foto/webp/foto-1100.webp`
+- Le immagini della lavorazione dei croissant sono illustrative, e il sito lo dice sotto le foto.
 
 ## Aggiungere una novità
 

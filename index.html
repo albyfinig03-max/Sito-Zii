@@ -104,7 +104,7 @@
       <nav class="nav" aria-label="Menu principale">
         <a href="#alice">Alice</a>
         <a href="#cucina">La cucina</a>
-        <a href="#abbinamenti">Abbinamenti</a>
+        <a href="#racconti">Racconti</a>
         <a href="#territorio">Territorio</a>
         <a href="#occasioni" data-stagionale>Natale</a>
         <a href="#contatti">Contatti</a>
@@ -200,25 +200,139 @@
             <figure><button type="button" class="g-btn"><img src="assets/foto/formaggi-fiori.jpg" alt="Formaggi stagionati e una forma ricoperta di petali di fiori secchi" width="1077" height="1400" loading="lazy"></button><figcaption>La forma ai fiori</figcaption></figure>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="cat reveal">
-          <div class="cat-testo">
-            <h3><span class="cat-tema">I croissant al burro</span> Il buongiorno ha il profumo del burro.</h3>
-            <p>Un mattarello, una sfoglia, tante pieghe e tutta la pazienza che le cose fatte bene richiedono. I nostri croissant prendono forma con una lavorazione artigianale, fatta di precisione, attesa e piccoli gesti.</p>
-            <p>Poi arriva il momento più bello: il forno si scalda, gli strati si sollevano, la sfoglia diventa dorata e il profumo del burro conquista ogni angolo della cucina. Un lavoro impegnativo, certo. Ma che soddisfazione!</p>
-            <p class="decorativa">Le favole più belle, a volte, profumano di burro.</p>
+    <!-- IL PICCOLO MONDO DI LA COUSINERA · racconti gastronomici
+         Per aggiungere un racconto: copia un <article class="racconto ...">, cambia numero, titolo, testo e immagini.
+         Le varianti di impaginazione sono racconto-sx (immagini a sinistra) e racconto-dx (immagini a destra). -->
+    <section id="racconti" class="section mondo" aria-labelledby="mondo-titolo">
+      <div class="wrap">
+        <header class="mondo-head reveal">
+          <div>
+            <h2 id="mondo-titolo"><span class="sopratitolo">Il piccolo mondo di La Cousinera</span> L'ingrediente segreto è la <em>meraviglia</em>.</h2>
           </div>
-          <div class="croissant">
-            <figure class="croissant-foto"><button type="button" class="g-btn"><img src="assets/foto/vetrina-piatti.jpg" alt="Croissant dorati sopra la vetrina della Cousinera; sotto, nel banco frigo, salumi, tomini, sughi e lasagne" width="1060" height="1400" loading="lazy"></button><figcaption>I croissant sopra la vetrina</figcaption></figure>
+          <div class="mondo-intro">
+            <svg class="ramo" aria-hidden="true"><use href="#ramo"/></svg>
+            <p>Storie di ingredienti, piccoli esperimenti di gusto, profumi appena sfornati e incontri irresistibili. Perché dietro ogni cosa buona c'è sempre qualcosa di bello da raccontare.</p>
+          </div>
+        </header>
+
+        <!-- 01 · LA MAGIA DEL FARE -->
+        <article class="racconto racconto-croissant" aria-labelledby="r1-titolo">
+          <div class="racconto-testo reveal">
+            <p class="racconto-num"><span>01</span> La magia del fare</p>
+            <h3 id="r1-titolo">Le favole più belle profumano di burro.</h3>
+            <p>Tutto comincia da una sfoglia, un mattarello e il profumo inconfondibile del burro. Poi vengono le pieghe, la pazienza, l'attesa e quella piccola magia che si compie davanti al forno.</p>
+            <p>Strato dopo strato, i nostri croissant prendono vita, trasformando il lavoro e la precisione in un momento di pura felicità. È anche questa la bellezza della cucina: scoprire quanta meraviglia possa nascondersi nelle cose apparentemente più semplici.</p>
+            <p class="racconto-chiusa">Un duro lavoro, ma che soddisfazione!</p>
             <aside class="fisica" aria-labelledby="fisica-titolo">
-              <h4 id="fisica-titolo">La fisica della bontà <span class="fisica-tema">Una curiosità di Alice</span></h4>
-              <p>Alice ama scoprire il perché delle piccole magie della cucina, e la sfoglia ne ha una bellissima.</p>
-              <p>Piega dopo piega, tra un velo di impasto e l'altro si formano strati sottilissimi di burro. In forno l'acqua contenuta nell'impasto e nel burro diventa vapore e solleva gli strati, mentre il burro, sciogliendosi, li tiene separati e li rende dorati e croccanti.</p>
-              <p>È così che un impasto piatto diventa leggero, alveolato, pieno di aria e di profumo.</p>
-            </aside>
-            <p class="placeholder">[DA COMPLETARE: le foto delle fasi di lavorazione dei croissant, dall'impasto alla cottura.]</p>
+                <h4 id="fisica-titolo">La fisica della bontà <span class="fisica-tema">Una curiosità di Alice</span></h4>
+                <p>Alice ama scoprire il perché delle piccole magie della cucina, e la sfoglia ne ha una bellissima.</p>
+                <p>Piega dopo piega, tra un velo di impasto e l'altro si formano strati sottilissimi di burro. In forno l'acqua contenuta nell'impasto e nel burro diventa vapore e solleva gli strati, mentre il burro, sciogliendosi, li tiene separati e li rende dorati e croccanti.</p>
+                <p>È così che un impasto piatto diventa leggero, alveolato, pieno di aria e di profumo.</p>
+              </aside>
           </div>
-        </div>
+          <div class="croissant-storia">
+            <figure class="cs-passo reveal">
+              <button type="button" class="g-btn" data-full="assets/foto/croissant-1-sfoglia.jpg">
+                <picture>
+                  <source type="image/webp" srcset="assets/foto/webp/croissant-1-sfoglia-560.webp 560w, assets/foto/webp/croissant-1-sfoglia-1100.webp 1100w" sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 230px">
+                  <img src="assets/foto/croissant-1-sfoglia.jpg" alt="Immagine illustrativa: un mattarello di legno sulla pasta sfoglia appena stesa, su un piano d'acciaio infarinato" width="1200" height="1175" loading="lazy" decoding="async">
+                </picture>
+              </button>
+              <figcaption><b>I</b> La sfoglia</figcaption>
+            </figure>
+            <figure class="cs-passo reveal">
+              <button type="button" class="g-btn" data-full="assets/foto/croissant-2-forma.jpg">
+                <picture>
+                  <source type="image/webp" srcset="assets/foto/webp/croissant-2-forma-560.webp 560w, assets/foto/webp/croissant-2-forma-1100.webp 1100w" sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 230px">
+                  <img src="assets/foto/croissant-2-forma.jpg" alt="Immagine illustrativa: un croissant crudo appena arrotolato, con gli strati della sfoglia ben visibili" width="1200" height="1200" loading="lazy" decoding="async">
+                </picture>
+              </button>
+              <figcaption><b>II</b> La forma</figcaption>
+            </figure>
+            <figure class="cs-passo reveal">
+              <button type="button" class="g-btn" data-full="assets/foto/croissant-3-girelle.jpg">
+                <picture>
+                  <source type="image/webp" srcset="assets/foto/webp/croissant-3-girelle-560.webp 560w, assets/foto/webp/croissant-3-girelle-1100.webp 1100w" sizes="(max-width: 640px) 46vw, (max-width: 960px) 30vw, 230px">
+                  <img src="assets/foto/croissant-3-girelle.jpg" alt="Immagine illustrativa: girelle di sfoglia crude dentro anelli d'acciaio, pronte per il forno" width="1200" height="1200" loading="lazy" decoding="async">
+                </picture>
+              </button>
+              <figcaption><b>III</b> L'attesa</figcaption>
+            </figure>
+            <figure class="cs-finale reveal">
+              <button type="button" class="g-btn" data-full="assets/foto/vetrina-piatti.jpg">
+                <picture>
+                  <source type="image/webp" srcset="assets/foto/webp/croissant-vetrina-480.webp 480w, assets/foto/webp/croissant-vetrina-760.webp 760w" sizes="(max-width: 960px) 92vw, 700px">
+                  <img src="assets/foto/croissant-vetrina.jpg" alt="Croissant dorati sopra la vetrina della Cousinera, accanto ad altri dolci sotto le campane di vetro" width="760" height="475" loading="lazy" decoding="async">
+                </picture>
+              </button>
+              <figcaption><b>IV</b> Dal forno alla vetrina</figcaption>
+            </figure>
+            <p class="cs-nota">Le immagini della lavorazione sono illustrative; l'ultima è la vetrina della Cousinera.</p>
+          </div>
+        </article>
+
+        <!-- 02 · PICCOLI TESORI GASTRONOMICI -->
+        <article class="racconto racconto-burri racconto-sx" aria-labelledby="r2-titolo">
+          <figure class="tavola reveal" aria-labelledby="tavola-didascalia">
+            <svg viewBox="0 0 420 420" role="img" aria-labelledby="tavola-titolo">
+              <title id="tavola-titolo">Illustrazione: un rametto di salvia e una fetta di limone</title>
+              <g class="salvia" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+                <path d="M118 360 C130 300 150 230 186 150 C200 120 214 96 232 74"/>
+                <path d="M150 268 C120 250 96 224 88 190 C120 196 146 222 150 268Z" class="foglia"/>
+                <path d="M160 238 C188 226 212 200 222 168 C192 172 166 198 160 238Z" class="foglia"/>
+                <path d="M176 188 C150 170 134 144 132 114 C160 124 178 152 176 188Z" class="foglia"/>
+                <path d="M196 140 C220 128 238 104 244 78 C218 84 200 108 196 140Z" class="foglia"/>
+                <path d="M210 108 C196 92 190 72 194 52 C210 64 216 86 210 108Z" class="foglia"/>
+                <path d="M118 360 C126 330 132 306 140 284" opacity=".5"/>
+              </g>
+              <g class="limone" fill="none" stroke="currentColor" stroke-width="1.4">
+                <circle cx="300" cy="292" r="74"/>
+                <circle cx="300" cy="292" r="62" opacity=".6"/>
+                <g opacity=".75">
+                  <path d="M300 292 L300 234"/><path d="M300 292 L341 251"/><path d="M300 292 L358 292"/><path d="M300 292 L341 333"/>
+                  <path d="M300 292 L300 350"/><path d="M300 292 L259 333"/><path d="M300 292 L242 292"/><path d="M300 292 L259 251"/>
+                </g>
+                <circle cx="300" cy="292" r="5" fill="currentColor"/>
+              </g>
+            </svg>
+            <figcaption id="tavola-didascalia">Salvia e limone</figcaption>
+          </figure>
+          <div class="racconto-testo reveal">
+            <p class="racconto-num"><span>02</span> Piccoli tesori gastronomici</p>
+            <h3 id="r2-titolo">Il gusto di lasciarsi sorprendere.</h3>
+            <p>A volte basta un ingrediente speciale per trasformare un piatto. La delicatezza del burro alla salvia, la freschezza di quello al limone, la scoperta di profumi e accostamenti inaspettati.</p>
+            <p>La nostra curiosità ci accompagna nella ricerca di piccole eccellenze gastronomiche, come il <strong>Burro 1889 delle Fattorie Fiandino</strong>, da portare nelle vostre cucine e da assaporare in modi sempre nuovi.</p>
+            <dl class="degustazione">
+              <div><dt>Burro alla salvia</dt><dd>Con ravioli, agnolotti e pasta fresca.</dd></div>
+              <div><dt>Burro al limone</dt><dd>Da scoprire con risotti, pesce e primi piatti delicati.</dd></div>
+            </dl>
+            <p class="racconto-chiusa">Perché la qualità è anche il piacere della scoperta.</p>
+          </div>
+        </article>
+
+        <!-- 03 · INCONTRI DI GUSTO -->
+        <article class="racconto racconto-incontri racconto-dx" aria-labelledby="r3-titolo">
+          <div class="racconto-testo reveal">
+            <p class="racconto-num"><span>03</span> Incontri di gusto</p>
+            <h3 id="r3-titolo">Certe bontà sono fatte per incontrarsi.</h3>
+            <p>Il profumo della nostra torta di nocciole, la morbidezza dello zabaione <strong>Zabà di Alberto</strong> di Marchetti Lab e il piacere di assaporarli insieme.</p>
+            <p>Un incontro di consistenze e sapori, una piccola coccola da concedersi o da condividere con chi si ama. Ci piace immaginare nuovi abbinamenti, suggerirvi piccoli piaceri gastronomici e farvi scoprire quanto possano essere sorprendenti le cose buone, quando si incontrano.</p>
+          </div>
+          <figure class="incontri-foto reveal">
+            <button type="button" class="g-btn" data-full="assets/foto/zaba-torta.jpg">
+              <picture>
+                <source type="image/webp" srcset="assets/foto/webp/zaba-torta-640.webp 640w, assets/foto/webp/zaba-torta-1100.webp 1100w" sizes="(max-width: 960px) 92vw, 50vw">
+                <img src="assets/foto/zaba-torta.jpg" alt="La torta di nocciole della Cousinera incartata con un fiocco bordeaux, accanto alle scatole de Lo Zabaione Zabà di Alberto" width="1242" height="1400" loading="lazy" decoding="async">
+              </picture>
+            </button>
+            <figcaption>Torta di nocciole e Zabà di Alberto</figcaption>
+          </figure>
+        </article>
+
+        <p class="mondo-nota reveal">Le specialità cambiano con le stagioni e con le scoperte di Alice: chiedici al banco cosa c'è di buono oggi.</p>
       </div>
     </section>
 
@@ -230,45 +344,6 @@
           <p>«Ti amo e ti adoro come la salsa al&nbsp;pomodoro.»</p>
           <footer>Scritto sulla parete della Cousinera</footer>
         </blockquote>
-      </div>
-    </section>
-
-    <!-- LE COSE BUONE SI INCONTRANO: abbinamenti consigliati -->
-    <section id="abbinamenti" class="section abbinamenti">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <h2>Le cose buone si incontrano.</h2>
-          <svg class="fregio" aria-hidden="true"><use href="#fregio"/></svg>
-          <p class="section-lead">Perché scegliere qualcosa di buono è un piacere. Scoprire come assaporarlo, ancora di più.</p>
-        </div>
-
-        <div class="abbinamenti-grid">
-          <article class="abbinamento abbinamento-foto reveal">
-            <figure><button type="button" class="g-btn"><img src="assets/foto/zaba-torta.jpg" alt="La torta di nocciole della Cousinera incartata con un fiocco bordeaux, accanto alle scatole de Lo Zabaione Zabà di Alberto" width="1242" height="1400" loading="lazy"></button><figcaption>Torta di nocciole e Zabà di Alberto</figcaption></figure>
-            <div class="abbinamento-testo">
-              <h3><span class="cat-tema">Torta di nocciole e zabaione</span> Due bontà, una sola meraviglia.</h3>
-              <p>Ci sono sapori che sembrano fatti per incontrarsi. La torta di nocciole della Cousinera e la cremosità dello zabaione <strong>Zabà di Alberto</strong>, prodotto da <strong>Marchetti Lab</strong>, danno vita a un abbinamento irresistibile.</p>
-              <p>Il gusto avvolgente delle nocciole incontra la morbidezza dello zabaione: un piccolo momento di felicità da concedersi, condividere o regalare.</p>
-            </div>
-          </article>
-
-          <article class="abbinamento abbinamento-burri reveal">
-            <svg class="ramo" aria-hidden="true"><use href="#ramo"/></svg>
-            <h3><span class="cat-tema">I burri aromatizzati</span> Anche un semplice ricciolo di burro può sorprendere.</h3>
-            <p>La ricerca delle cose buone ci porta continuamente a scoprire piccoli tesori. Come il <strong>Burro 1889 delle Fattorie Fiandino</strong>, nelle sue profumatissime varianti alla salvia e al limone: il primo delicatamente aromatico, il secondo fresco e agrumato.</p>
-            <dl class="degustazione">
-              <div>
-                <dt>Burro alla salvia</dt>
-                <dd>Con ravioli, agnolotti e pasta fresca.</dd>
-              </div>
-              <div>
-                <dt>Burro al limone</dt>
-                <dd>Da scoprire con risotti, pesce e primi piatti delicati.</dd>
-              </div>
-            </dl>
-            <p class="nota-selezione">La selezione cambia nel tempo: chiedici al banco cosa c'è di nuovo.</p>
-          </article>
-        </div>
       </div>
     </section>
 

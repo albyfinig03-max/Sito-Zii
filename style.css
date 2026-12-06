@@ -803,12 +803,11 @@ html[data-stagione="pasqua"] {
 }
 
 /* Movimento ridotto (impostazione "Riduci movimento" / "Rimuovi animazioni" del telefono, o risparmio energetico):
-   niente spostamenti, ingrandimenti, ondeggiamenti e parallasse; restano le dissolvenze e i tratti che si disegnano. */
+   niente spostamenti, ingrandimenti, ondeggiamenti e parallasse; restano le tendine che svelano le foto,
+   le dissolvenze e i tratti che si disegnano. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .js [data-anim="sfuma"] { transform: none; }
-  .js [data-anim="svela"] .cornice, .js [data-anim="lato"] .cornice { clip-path: none; opacity: 0; transition: opacity 1.2s ease; transition-delay: var(--ritardo, 0s); }
-  .js [data-anim="svela"].visto .cornice, .js [data-anim="lato"].visto .cornice { opacity: 1; }
   .js [data-anim] .cornice img, .g-btn:hover .cornice img, .percorso-link:hover .cornice img { transform: none !important; }
   .cornice[data-parallax] picture { transform: none; }
   .js .copertina .entra { animation-name: sfuma; }

@@ -1,2 +1,4 @@
 .impeccable/hook.cache.json
 .DS_Store
+# originali pesanti delle foto: sul sito vanno solo i JPG in assets/foto/
+assets/foto/*.png

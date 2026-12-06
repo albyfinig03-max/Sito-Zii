@@ -108,6 +108,24 @@ Regole del sito:
 - non promettere disponibilità continue, perché la selezione cambia nel tempo;
 - l'articolo di Renato Dutto si cita solo nella pagina "Parlano di noi".
 
+## Quando arriverà il dominio
+
+Il sito oggi è su `https://albyfinig03-max.github.io/Sito-Zii/`. Con un dominio proprio (per esempio `lacousinera.it`):
+
+1. Su GitHub: **Settings → Pages → Custom domain**, scrivi il dominio e salva (GitHub crea il file `CNAME`).
+2. Dal fornitore del dominio, nei DNS:
+   - per il dominio senza www: quattro record **A** verso `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`;
+   - per `www`: un record **CNAME** verso `albyfinig03-max.github.io`.
+3. Quando GitHub conferma il dominio, spunta **Enforce HTTPS**.
+4. Aggiorna l'indirizzo del sito in tre posti e lancia `python3 genera.py`:
+   `URL_SITO` in `genera.py`, gli indirizzi in `_sorgente/parti/dati-strutturati.json` e la riga `Sitemap` in `robots.txt`.
+
+I collegamenti interni sono relativi: le pagine funzionano senza altre modifiche.
+
+## Registro delle modifiche
+
+L'elenco di tutte le modifiche, con le PR, è in `CHANGELOG.md`.
+
 ## Come si lavora
 
 Ogni modifica passa da una pull request: niente push diretti su `main`.

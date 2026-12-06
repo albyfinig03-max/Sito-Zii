@@ -52,7 +52,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.12; mar
 h1 { font-size: clamp(2.5rem, 5.6vw, 4.4rem); letter-spacing: -.012em; }
 h1 em { font-family: var(--script); font-style: normal; font-size: 1.3em; line-height: .8; color: var(--bordeaux); }
 h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.01em; }
-h3 { font-size: 1.3rem; }
+h3 { font-size: 1.45rem; }
 p { margin: 0 0 1em; }
 
 .fregio { display: block; width: 180px; height: 29px; color: var(--bordeaux); margin: .2rem 0 1.2rem; opacity: .85; }
@@ -142,28 +142,65 @@ p { margin: 0 0 1em; }
 .cat-tema { display: block; font-family: var(--sans); font-style: normal; font-size: .76rem; line-height: 1.4; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--olive); margin-bottom: .7rem; }
 .cat-testo h3 + p { margin-bottom: .9rem; }
 .decorativa { font-family: var(--script); font-size: 1.9rem; line-height: 1.2; color: var(--bordeaux); margin-top: 1.2rem !important; }
-.croissant { display: grid; grid-template-columns: .9fr 1.1fr; gap: 1.4rem; align-items: start; }
-.croissant-foto { margin: 0; background: var(--paper); border: 1px solid var(--line); padding: .5rem .5rem 0; }
-.croissant-foto figcaption { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; text-align: center; color: var(--bordeaux); padding: .7rem 0 .65rem; }
 .fisica { background: var(--paper); border: 3px double var(--olive); padding: 1.6rem 1.7rem; font-size: 1rem; }
 .fisica-tema { display: block; font-family: var(--sans); font-style: normal; font-size: .74rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--olive); margin-top: .5rem; }
-.fisica h4 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.6rem; color: var(--brown-900); margin: 0 0 .8rem; }
+.fisica h4 { font-family: var(--serif); font-style: italic; font-weight: 400; font-size: 1.85rem; color: var(--brown-900); margin: 0 0 .8rem; }
 .fisica p:last-child { margin-bottom: 0; }
-.croissant .placeholder { grid-column: 1 / -1; margin: 0; }
 
-/* ---------- Le cose buone si incontrano ---------- */
-.abbinamenti-grid { display: grid; grid-template-columns: 1.25fr .75fr; gap: clamp(1.5rem, 4vw, 2.6rem); align-items: stretch; }
-.abbinamento-foto { display: grid; grid-template-columns: .9fr 1.1fr; gap: clamp(1.4rem, 3vw, 2.2rem); align-items: center; }
-.abbinamento-foto figure { margin: 0; background: var(--paper); border: 1px solid var(--line); padding: .5rem .5rem 0; }
-.abbinamento-foto figcaption { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; text-align: center; color: var(--bordeaux); padding: .7rem 0 .65rem; }
-.abbinamento h3 { font-style: italic; font-size: clamp(1.5rem, 2.4vw, 1.85rem); }
-.abbinamento-burri { background: var(--paper); border: 3px double var(--bordeaux); padding: 2rem 1.9rem; }
-.abbinamento-burri .ramo { width: 96px; height: 38px; color: var(--sage); display: block; margin-bottom: .8rem; }
+/* Suggerimenti di degustazione */
 .degustazione { margin: 1.4rem 0; padding: 0; }
 .degustazione div { padding: .8rem 0; border-top: 1px solid var(--line); }
 .degustazione dt { font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--bordeaux); }
 .degustazione dd { margin: .15rem 0 0; color: var(--brown-soft); font-size: 1rem; }
-.nota-selezione { font-size: .92rem; color: var(--brown-soft); margin: 0; }
+
+/* ---------- Il piccolo mondo di La Cousinera: racconti gastronomici ---------- */
+.mondo { background: var(--grain), linear-gradient(180deg, var(--cream), var(--ivory) 40%, var(--cream)); border-block: 1px solid var(--line); }
+.mondo-head { display: grid; grid-template-columns: 1.35fr .65fr; gap: clamp(2rem, 5vw, 4rem); align-items: end; padding-bottom: clamp(2.5rem, 6vw, 4.5rem); margin-bottom: clamp(3rem, 7vw, 5.5rem); border-bottom: 1px solid var(--line); }
+.mondo-head h2 { font-size: clamp(2.8rem, 7.4vw, 6rem); line-height: 1.02; letter-spacing: -.02em; margin: 0; }
+.mondo-head h2 .sopratitolo { display: block; font-family: var(--sans); font-size: .8rem; line-height: 1.4; letter-spacing: .22em; margin-bottom: 1.4rem; }
+.mondo-head h2 em { font-family: var(--script); font-style: normal; font-size: 1.15em; color: var(--bordeaux); }
+.mondo-intro .ramo { width: 110px; height: 44px; color: var(--sage); display: block; margin-bottom: 1rem; }
+.mondo-intro p { font-family: var(--serif); font-style: italic; font-size: 1.2rem; line-height: 1.5; color: var(--brown-900); margin: 0; }
+
+.racconto { display: grid; gap: clamp(2rem, 6vw, 5.5rem); align-items: center; padding-block: clamp(2rem, 5vw, 4rem); }
+.racconto + .racconto { border-top: 1px solid var(--line); }
+.racconto-sx { grid-template-columns: .9fr 1.1fr; }
+.racconto-dx { grid-template-columns: 1fr 1.1fr; }
+.racconto-num { display: flex; align-items: center; gap: .9rem; font-size: .76rem; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--olive); margin-bottom: 1.2rem; }
+.racconto-num span { font-family: var(--serif); font-size: 1.05rem; letter-spacing: .04em; color: var(--bordeaux); padding-right: .9rem; border-right: 1px solid var(--line); }
+.racconto h3 { font-size: clamp(1.9rem, 3.6vw, 2.8rem); line-height: 1.1; margin-bottom: 1.2rem; }
+.racconto-testo > p { max-width: 34em; }
+.racconto-chiusa { font-family: var(--script); font-size: 2.1rem; line-height: 1.2; color: var(--bordeaux); margin-top: 1.4rem; }
+.racconto .degustazione { max-width: 30em; }
+
+/* 01 · croissant: il racconto più ampio, testo accanto a una sequenza di immagini */
+.racconto-croissant { grid-template-columns: .8fr 1.2fr; align-items: start; }
+.racconto-croissant .racconto-testo { position: sticky; top: 110px; }
+.racconto-croissant .fisica { margin-top: 2rem; }
+.croissant-storia { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; }
+.cs-finale { grid-column: 1 / -1; margin: 0; }
+.cs-finale .g-btn img { aspect-ratio: 16 / 10; }
+.cs-passo { grid-column: span 2; margin: 0; }
+.cs-passo .g-btn img { aspect-ratio: 1; }
+.croissant-storia figure { background: var(--paper); border: 1px solid var(--line); padding: .5rem; }
+.croissant-storia figcaption { display: flex; gap: .6rem; align-items: baseline; font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--bordeaux); padding: .65rem .2rem .2rem; }
+.croissant-storia figcaption b { font-family: var(--serif); font-weight: 400; font-style: italic; text-transform: none; letter-spacing: 0; font-size: 1rem; color: var(--olive); }
+.cs-nota { grid-column: 1 / -1; font-family: var(--serif); font-style: italic; font-size: .92rem; color: var(--brown-soft); margin: .2rem 0 0; }
+
+/* 02 · tavola illustrata */
+.tavola { margin: 0; background: var(--paper); border: 3px double var(--olive); padding: clamp(1.5rem, 4vw, 3rem); text-align: center; }
+.tavola svg { width: 100%; max-width: 380px; height: auto; display: block; margin: 0 auto; }
+.tavola .salvia { color: var(--olive); }
+.tavola .salvia .foglia { fill: rgba(142, 154, 120, .28); }
+.tavola .limone { color: #b39a45; }
+.tavola .limone > circle:first-child { fill: rgba(232, 208, 120, .22); }
+.tavola figcaption { font-family: var(--serif); font-style: italic; color: var(--brown-soft); margin-top: .8rem; }
+
+/* 03 · foto immersiva che arriva fino al bordo della pagina */
+.incontri-foto { margin: 0; margin-right: calc(-1 * max(clamp(1.1rem, 4vw, 2.2rem), (100vw - 1180px) / 2 + 2.2rem)); }
+.incontri-foto .g-btn img { aspect-ratio: 5 / 4; }
+.incontri-foto figcaption { font-family: var(--serif); font-style: italic; font-size: .95rem; color: var(--brown-soft); margin-top: .8rem; }
+.mondo-nota { text-align: center; font-family: var(--serif); font-style: italic; color: var(--brown-soft); margin: clamp(2rem, 5vw, 3.5rem) auto 0; padding-top: 2rem; border-top: 1px solid var(--line); max-width: 40em; }
 
 /* ---------- La frase sulla parete ---------- */
 .frase { background: var(--grain), var(--kraft); padding: clamp(4rem, 9vw, 6.5rem) 0; text-align: center; border-block: 1px solid var(--line); }
@@ -239,7 +276,7 @@ p { margin: 0 0 1em; }
 .posts { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(1.2rem, 3vw, 2.2rem); }
 .post .g-btn { border: 1px solid var(--line); padding: .5rem; background: var(--paper); margin-bottom: 1.1rem; }
 .post .g-btn img { aspect-ratio: 4 / 5; }
-.post h3 { font-size: 1.35rem; margin-bottom: .4rem; }
+.post h3 { font-size: 1.45rem; margin-bottom: .4rem; }
 .post p { color: var(--brown-soft); font-size: 1rem; }
 .social { display: flex; align-items: center; justify-content: center; gap: 1rem 1.5rem; flex-wrap: wrap; margin: 2.8rem 0 0; padding-top: 2.2rem; border-top: 1px solid var(--line); font-family: var(--serif); font-style: italic; font-size: 1.15rem; color: var(--brown-900); }
 
@@ -308,7 +345,11 @@ p { margin: 0 0 1em; }
   .cat { grid-template-columns: 1fr; gap: 1.2rem; }
   .cat-testo { position: static; }
   .posts { grid-template-columns: 1fr 1fr; }
-  .croissant, .abbinamenti-grid, .abbinamento-foto, .filosofia-grid, .contatti-media { grid-template-columns: 1fr; }
+  .mondo-head, .racconto-sx, .racconto-dx, .racconto-croissant { grid-template-columns: 1fr; }
+  .racconto-croissant .racconto-testo { position: static; }
+  .racconto-sx .tavola { order: 2; }
+  .incontri-foto { margin-right: 0; }
+  .filosofia-grid, .contatti-media { grid-template-columns: 1fr; }
   .mappa-colline svg { max-width: 360px; }
 }
 @media (max-width: 640px) {
@@ -316,6 +357,9 @@ p { margin: 0 0 1em; }
   .gallery { grid-template-columns: 1fr 1fr; }
   .gallery .g-wide { grid-column: span 2; }
   .posts { grid-template-columns: 1fr; }
+  .cs-passo { grid-column: span 3; }
+  .cs-passo:first-child { grid-column: 1 / -1; }
+  .cs-passo:first-child .g-btn img { aspect-ratio: 16 / 11; }
   .contact-list li { grid-template-columns: 1fr; gap: 0; }
   .footer-right { text-align: left; }
   .header-inner { padding-block: .4rem; }

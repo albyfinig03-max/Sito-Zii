@@ -802,11 +802,24 @@ html[data-stagione="pasqua"] {
   .articolo-corpo { columns: 1; }
 }
 
+/* Movimento ridotto (impostazione "Riduci movimento" / "Rimuovi animazioni" del telefono, o risparmio energetico):
+   niente spostamenti, ingrandimenti, ondeggiamenti e parallasse; restano le dissolvenze e i tratti che si disegnano. */
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
-  .js [data-anim] .cornice, .js [data-anim] .cornice img, .js [data-anim="sfuma"] { clip-path: none !important; opacity: 1 !important; transform: none !important; }
-  .js .disegna, .js .copertina-ramo { stroke-dashoffset: 0 !important; fill-opacity: 1 !important; }
-  .ondeggia, .luci i { animation: none !important; }
-  .sequenza-linea::after { transform: none; }
-  ::view-transition-old(root), ::view-transition-new(root) { animation: none !important; }
+  html { scroll-behavior: auto; }
+  .js [data-anim="sfuma"] { transform: none; }
+  .js [data-anim="svela"] .cornice, .js [data-anim="lato"] .cornice { clip-path: none; opacity: 0; transition: opacity 1.2s ease; transition-delay: var(--ritardo, 0s); }
+  .js [data-anim="svela"].visto .cornice, .js [data-anim="lato"].visto .cornice { opacity: 1; }
+  .js [data-anim] .cornice img, .g-btn:hover .cornice img, .percorso-link:hover .cornice img { transform: none !important; }
+  .cornice[data-parallax] picture { transform: none; }
+  .js .copertina .entra { animation-name: sfuma; }
+  .js .copertina-foto .cornice { animation-name: sfuma; }
+  .js .copertina-foto .cornice img { animation: none; }
+  .ondeggia, .luci i { animation: none; }
+  .js .strati .strato { transition: none; }
+  .indice-carta, .indice-lista li { transform: none !important; }
+  .istantanee .foto:hover, .ventaglio .foto:hover, .cartellino:hover, .cartellino:focus-visible { transform: rotate(var(--r, 0deg)); }
+  .btn:hover .freccia, .vai:hover .freccia, .percorso-link:hover .percorso-vai .freccia, .sommario-lista a:hover .freccia, .avviso-festa a:hover .freccia { transform: none; }
+  ::view-transition-old(root) { animation: sfuma-via .3s ease both; }
+  ::view-transition-new(root) { animation: sfuma .4s ease both; }
 }
+@keyframes sfuma-via { to { opacity: 0; } }

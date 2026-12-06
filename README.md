@@ -40,7 +40,9 @@ Dopo ogni modifica:
 python3 genera.py
 ```
 
-(serve Python 3 con Pillow: `pip3 install pillow`). La cartella `_sorgente/` non viene pubblicata.
+(serve Python 3 con Pillow: `pip3 install pillow`).
+La cartella `_sorgente/` è raggiungibile online (il file `.nojekyll` fa pubblicare tutto così com'è),
+ma nessuna pagina la collega e il repository è comunque pubblico: non metterci nulla di riservato.
 
 Nei sorgenti si possono usare tre scorciatoie:
 

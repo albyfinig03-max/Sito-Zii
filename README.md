@@ -108,6 +108,17 @@ Regole del sito:
 - non promettere disponibilità continue, perché la selezione cambia nel tempo;
 - l'articolo di Renato Dutto si cita solo nella pagina "Parlano di noi".
 
+## Caratteri e privacy
+
+I caratteri (Libre Caslon Text, Great Vibes, Source Sans 3) sono ospitati sul sito stesso, in
+`assets/fonts/` con le regole in `assets/fonts.css`: sono i file originali di Google Fonts
+(licenza SIL Open Font License), così le pagine non chiedono nulla ai server di Google.
+Non aggiungere di nuovo il collegamento a fonts.googleapis.com.
+
+L'unico contenuto esterno rimasto è la **mappa Google** in "Vieni a trovarci" (un riquadro incorporato
+da google.com). I link a Facebook e a Google Maps sono semplici collegamenti: non caricano nulla
+finché non si clicca.
+
 ## Il dominio
 
 Il sito è su **https://cousinera.it** (anche `www.cousinera.it`, che rimanda lì).

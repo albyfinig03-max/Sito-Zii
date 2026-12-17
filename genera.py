@@ -174,7 +174,7 @@ def genera():
         }
         pagina = testa + testata + corpo + piede
         # versione dei file condivisi: quando cambiano, i telefoni scaricano subito quelli nuovi
-        for f in ("style.css", "assets/js/sito.js", "assets/js/stagioni.js"):
+        for f in ("assets/fonts.css", "style.css", "assets/js/sito.js", "assets/js/stagioni.js"):
             pagina = pagina.replace(f'@/{f}"', f'@/{f}?v={versione(f)}"')
         for k, v in sostituzioni.items():
             pagina = pagina.replace(k, v)

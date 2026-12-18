@@ -41,7 +41,14 @@
             <foto nome="interno-renna" zoom anim="lato" style="--ritardo:.2s" sizes="(max-width: 900px) 56vw, 20rem" alt="Un angolo della bottega addobbato per le feste, con una renna decorativa, la carta da parati a foglie e la credenza con conserve, oli e farine" didascalia="Dentro la bottega"></foto>
           </div>
           <div class="mappa" data-anim="sfuma">
-            <iframe title="Mappa: La Cousinera in Piazza IV Novembre 1, Antignano (AT)" src="https://www.google.com/maps?q=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <!-- La mappa di Google si carica solo dopo il consenso ai cookie (data-src invece di src: la attiva sito.js) -->
+            <div class="mappa-riquadro in-attesa">
+              <iframe title="Mappa: La Cousinera in Piazza IV Novembre 1, Antignano (AT)" data-src="https://www.google.com/maps?q=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <div class="mappa-attesa">
+                <p>La mappa è di Google e può usare i suoi cookie: per vederla qui serve il vostro consenso.</p>
+                <button type="button" class="btn btn-linea" data-cookie="si">Mostra la mappa</button>
+              </div>
+            </div>
             <p><a class="vai" href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia" target="_blank" rel="noopener"><span>Apri l'indirizzo in Google Maps</span> <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a></p>
           </div>
         </div>

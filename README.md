@@ -115,9 +115,13 @@ I caratteri (Libre Caslon Text, Great Vibes, Source Sans 3) sono ospitati sul si
 (licenza SIL Open Font License), così le pagine non chiedono nulla ai server di Google.
 Non aggiungere di nuovo il collegamento a fonts.googleapis.com.
 
-L'unico contenuto esterno rimasto è la **mappa Google** in "Vieni a trovarci" (un riquadro incorporato
-da google.com). I link a Facebook e a Google Maps sono semplici collegamenti: non caricano nulla
-finché non si clicca.
+L'unico contenuto esterno è la **mappa Google** in "Vieni a trovarci". Per questo c'è il banner dei cookie
+(in `_sorgente/parti/piede.html`, gestito da `assets/js/sito.js`): la mappa si carica solo dopo "Accetto"
+o "Mostra la mappa". La scelta resta salvata nel browser; un rifiuto vale sei mesi. Dal piè di pagina
+"Preferenze cookie" riapre il banner. L'informativa è la pagina `/privacy-e-cookie/`
+(`_sorgente/pagine/privacy-e-cookie.html`, fuori dal menu): va aggiornata se si aggiungono
+moduli, statistiche, video o altri contenuti esterni.
+I link a Facebook e a Google Maps sono semplici collegamenti: non caricano nulla finché non si clicca.
 
 ## Il dominio
 

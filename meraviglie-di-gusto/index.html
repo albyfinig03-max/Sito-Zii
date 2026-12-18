@@ -21,10 +21,10 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/fonts.css?v=2e1a9da3">
-  <link rel="stylesheet" href="../style.css?v=b936c308">
+  <link rel="stylesheet" href="../style.css?v=31b41ffa">
   <script>document.documentElement.classList.add('js');</script>
   <script src="../assets/js/stagioni.js?v=a5e48160"></script>
-  <script src="../assets/js/sito.js?v=a99901c2" defer></script>
+  <script src="../assets/js/sito.js?v=0ba20cbe" defer></script>
   
 </head>
 <body data-pagina="meraviglie-di-gusto">
@@ -451,10 +451,25 @@
       <div class="piede-destra">
         <p><a class="link" href="https://www.facebook.com/people/La-Cousinera/61589142561315/" target="_blank" rel="noopener">Seguici su Facebook</a></p>
         <p>© <span class="anno">2026</span> La Cousinera</p>
+        <p><a class="link" href="mailto:alicedalcol.84@gmail.com">alicedalcol.84@gmail.com</a></p>
         <p>P. IVA 01778670057</p>
+        <p><a class="link" href="../privacy-e-cookie/">Privacy e cookie</a> · <button type="button" class="link-bottone" data-cookie-scelta>Preferenze cookie</button></p>
       </div>
     </div>
   </footer>
+
+  <!-- Banner dei cookie: compare finché non si sceglie (lo gestisce assets/js/sito.js).
+       Gli unici cookie non tecnici sono quelli della mappa Google in "Vieni a trovarci",
+       che si carica solo dopo "Accetto". -->
+  <section class="cookie" id="cookie" role="dialog" aria-labelledby="cookie-titolo" aria-describedby="cookie-testo" hidden>
+    <button type="button" class="cookie-chiudi" data-cookie="no" aria-label="Chiudi e rifiuta">×</button>
+    <p class="cookie-titolo" id="cookie-titolo">Due parole sui cookie</p>
+    <p id="cookie-testo">Questo sito non usa cookie per statistiche o pubblicità. L'unica eccezione è la mappa di Google nella pagina "Vieni a trovarci", che può usare cookie di Google: la mostriamo solo se ci date il permesso. <a class="link" href="../privacy-e-cookie/">Saperne di più</a></p>
+    <div class="cookie-azioni">
+      <button type="button" class="btn btn-linea" data-cookie="no">Rifiuto</button>
+      <button type="button" class="btn btn-pieno" data-cookie="si">Accetto</button>
+    </div>
+  </section>
 
   <!-- Foto ingrandita -->
   <dialog class="lightbox" aria-label="Foto ingrandita">

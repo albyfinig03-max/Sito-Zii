@@ -21,10 +21,10 @@
 
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/fonts.css?v=2e1a9da3">
-  <link rel="stylesheet" href="../style.css?v=b936c308">
+  <link rel="stylesheet" href="../style.css?v=31b41ffa">
   <script>document.documentElement.classList.add('js');</script>
   <script src="../assets/js/stagioni.js?v=a5e48160"></script>
-  <script src="../assets/js/sito.js?v=a99901c2" defer></script>
+  <script src="../assets/js/sito.js?v=0ba20cbe" defer></script>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -340,7 +340,14 @@
             <figure class="foto" data-anim="lato" style="--ritardo:.2s"><button type="button" class="g-btn" data-full="../assets/foto/interno-renna.jpg" aria-label="Ingrandisci: Dentro la bottega"><span class="cornice"><picture><source type="image/webp" srcset="../assets/foto/webp/interno-renna-640.webp 640w, ../assets/foto/webp/interno-renna-1061.webp 1061w" sizes="(max-width: 900px) 56vw, 20rem"><img src="../assets/foto/interno-renna.jpg" alt="Un angolo della bottega addobbato per le feste, con una renna decorativa, la carta da parati a foglie e la credenza con conserve, oli e farine" width="1061" height="1400" loading="lazy" decoding="async"></picture></span></button><figcaption>Dentro la bottega</figcaption></figure>
           </div>
           <div class="mappa" data-anim="sfuma">
-            <iframe title="Mappa: La Cousinera in Piazza IV Novembre 1, Antignano (AT)" src="https://www.google.com/maps?q=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <!-- La mappa di Google si carica solo dopo il consenso ai cookie (data-src invece di src: la attiva sito.js) -->
+            <div class="mappa-riquadro in-attesa">
+              <iframe title="Mappa: La Cousinera in Piazza IV Novembre 1, Antignano (AT)" data-src="https://www.google.com/maps?q=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+              <div class="mappa-attesa">
+                <p>La mappa è di Google e può usare i suoi cookie: per vederla qui serve il vostro consenso.</p>
+                <button type="button" class="btn btn-linea" data-cookie="si">Mostra la mappa</button>
+              </div>
+            </div>
             <p><a class="vai" href="https://www.google.com/maps/search/?api=1&amp;query=Piazza+IV+Novembre+1%2C+14010+Antignano+AT%2C+Italia" target="_blank" rel="noopener"><span>Apri l'indirizzo in Google Maps</span> <svg class="freccia" aria-hidden="true"><use href="#freccia"/></svg></a></p>
           </div>
         </div>
@@ -416,10 +423,25 @@
       <div class="piede-destra">
         <p><a class="link" href="https://www.facebook.com/people/La-Cousinera/61589142561315/" target="_blank" rel="noopener">Seguici su Facebook</a></p>
         <p>© <span class="anno">2026</span> La Cousinera</p>
+        <p><a class="link" href="mailto:alicedalcol.84@gmail.com">alicedalcol.84@gmail.com</a></p>
         <p>P. IVA 01778670057</p>
+        <p><a class="link" href="../privacy-e-cookie/">Privacy e cookie</a> · <button type="button" class="link-bottone" data-cookie-scelta>Preferenze cookie</button></p>
       </div>
     </div>
   </footer>
+
+  <!-- Banner dei cookie: compare finché non si sceglie (lo gestisce assets/js/sito.js).
+       Gli unici cookie non tecnici sono quelli della mappa Google in "Vieni a trovarci",
+       che si carica solo dopo "Accetto". -->
+  <section class="cookie" id="cookie" role="dialog" aria-labelledby="cookie-titolo" aria-describedby="cookie-testo" hidden>
+    <button type="button" class="cookie-chiudi" data-cookie="no" aria-label="Chiudi e rifiuta">×</button>
+    <p class="cookie-titolo" id="cookie-titolo">Due parole sui cookie</p>
+    <p id="cookie-testo">Questo sito non usa cookie per statistiche o pubblicità. L'unica eccezione è la mappa di Google nella pagina "Vieni a trovarci", che può usare cookie di Google: la mostriamo solo se ci date il permesso. <a class="link" href="../privacy-e-cookie/">Saperne di più</a></p>
+    <div class="cookie-azioni">
+      <button type="button" class="btn btn-linea" data-cookie="no">Rifiuto</button>
+      <button type="button" class="btn btn-pieno" data-cookie="si">Accetto</button>
+    </div>
+  </section>
 
   <!-- Foto ingrandita -->
   <dialog class="lightbox" aria-label="Foto ingrandita">

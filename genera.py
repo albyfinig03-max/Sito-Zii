@@ -60,6 +60,11 @@ PAGINE = [
      "titolo": "Vieni a trovarci · Piazza IV Novembre 1, Antignano (AT) · La Cousinera",
      "descrizione": "Dove siamo: La Cousinera, Dispensario Gastronomico in Piazza IV Novembre 1 ad Antignano (Asti). Contatti, orari, mappa e indicazioni.",
      "og": "vetrina-verticale"},
+    # fuori dal menu: si raggiunge dal piè di pagina e dal banner dei cookie
+    {"slug": "privacy-e-cookie", "voce": "Privacy e cookie", "num": "", "menu": False,
+     "titolo": "Privacy e cookie · La Cousinera, Antignano",
+     "descrizione": "Come il sito della Cousinera tratta i dati di chi lo visita: niente statistiche né pubblicità, solo la mappa di Google, caricata con il vostro consenso.",
+     "og": "bancone"},
 ]
 
 
@@ -144,6 +149,8 @@ def espandi(testo, base):
 def menu(slug_attivo, base, classe):
     voci = []
     for p in PAGINE:
+        if p.get("menu") is False:
+            continue
         corrente = ' aria-current="page"' if p["slug"] == slug_attivo else ""
         if classe == "indice":
             num = f'<span class="indice-num">{p["num"] or "·"}</span>'
@@ -174,7 +181,7 @@ def genera():
         }
         pagina = testa + testata + corpo + piede
         # versione dei file condivisi: quando cambiano, i telefoni scaricano subito quelli nuovi
-        for f in ("style.css", "assets/js/sito.js", "assets/js/stagioni.js"):
+        for f in ("assets/fonts.css", "style.css", "assets/js/sito.js", "assets/js/stagioni.js"):
             pagina = pagina.replace(f'@/{f}"', f'@/{f}?v={versione(f)}"')
         for k, v in sostituzioni.items():
             pagina = pagina.replace(k, v)

@@ -3,6 +3,12 @@
 Tutte le modifiche al sito di La Cousinera, in ordine, con la pull request che le ha portate online.
 Ogni PR è stata unita su `main` e pubblicata da GitHub Pages: https://cousinera.it
 
+## 18 dicembre 2026
+
+| PR | Cosa è cambiato |
+|---|---|
+| [#17](https://github.com/albyfinig03-max/Sito-Zii/pull/17) | Caratteri ospitati sul sito invece che su Google Fonts (stesso aspetto, nessuna richiesta a Google); banner dei cookie, mappa Google caricata solo con il consenso, nuova pagina "Privacy e cookie", email e link alla privacy nel piè di pagina |
+
 ## 6 dicembre 2026
 
 | PR | Cosa è cambiato |

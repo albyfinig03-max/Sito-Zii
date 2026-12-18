@@ -5,6 +5,7 @@
    - parallasse leggerissima sulle foto grandi
    - linea della sequenza del croissant
    - foto a schermo intero
+   - banner dei cookie e mappa di Google (solo con il consenso)
    ===================================================================== */
 (function () {
   "use strict";
@@ -97,6 +98,51 @@
     window.addEventListener("resize", richiedi);
     aggiorna();
   }
+
+  /* ---------- Cookie: la mappa di Google si carica solo con il consenso ----------
+     La scelta resta salvata nel browser (localStorage, nessun cookie).
+     Un "no" vale sei mesi, poi il banner ricompare. */
+  var CHIAVE = "cousinera-cookie";
+  var SEI_MESI = 182 * 24 * 3600 * 1000;
+  var banner = document.getElementById("cookie");
+  function leggiScelta() {
+    try {
+      var s = JSON.parse(localStorage.getItem(CHIAVE));
+      if (s && (s.v === "si" || (s.v === "no" && Date.now() - s.t < SEI_MESI))) return s.v;
+    } catch (e) {}
+    return null;
+  }
+  function aggiornaMappe(scelta) {
+    document.querySelectorAll(".mappa-riquadro").forEach(function (box) {
+      var fr = box.querySelector("iframe[data-src]");
+      if (!fr) return;
+      if (scelta === "si") {
+        if (fr.getAttribute("src") !== fr.dataset.src) fr.setAttribute("src", fr.dataset.src);
+        box.classList.remove("in-attesa");
+      } else {
+        fr.removeAttribute("src");
+        box.classList.add("in-attesa");
+      }
+    });
+  }
+  function scegli(v) {
+    try { localStorage.setItem(CHIAVE, JSON.stringify({ v: v, t: Date.now() })); } catch (e) {}
+    if (banner) banner.hidden = true;
+    aggiornaMappe(v);
+  }
+  var scelta = leggiScelta();
+  aggiornaMappe(scelta);
+  if (banner && !scelta) banner.hidden = false;
+  document.querySelectorAll("[data-cookie]").forEach(function (b) {
+    b.addEventListener("click", function () { scegli(b.dataset.cookie); });
+  });
+  document.querySelectorAll("[data-cookie-scelta]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (!banner) return;
+      banner.hidden = false;
+      banner.querySelector(".btn-pieno").focus();
+    });
+  });
 
   /* ---------- Foto a schermo intero ---------- */
   var lb = document.querySelector(".lightbox");
